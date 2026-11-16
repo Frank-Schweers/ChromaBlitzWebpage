@@ -34,7 +34,9 @@ const blueCoinPrices = {
     "diet_pills_temp": 65,
     "gift_card_temp": 100,
     "energy_drink_temp": 150,
-    "coffee_machine_temp": 120
+    "coffee_machine_temp": 120,
+    "savings_account": 65,
+    "blue_key": 40
   },
   "characters": {
     "potty": 10,

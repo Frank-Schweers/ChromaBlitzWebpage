@@ -36,6 +36,18 @@ const gameRelics = [
     "upgrade": null
   },
   {
+    "id": "blue_key",
+    "name": "Blue Key",
+    "effect": "Gain 35 additional Blue Coins at the end of the run.",
+    "upgrade": "Gain 70 additional Blue Coins at the end of the run.",
+    "art": "assets/relics/blue_key.png",
+    "rarity": "Advanced",
+    "sources": [
+      "Shop"
+    ],
+    "shopPrice": 95
+  },
+  {
     "sources": [
       "Treasure"
     ],
@@ -45,6 +57,18 @@ const gameRelics = [
     "effect": "At the start of battle, reduce the cost of 2 random cards in your hand by 5 for that battle.",
     "upgrade": "At the start of battle, reduce the cost of all cards in your hand by 5 for that battle.",
     "art": "assets/relics/burnt_letter.png",
+    "shopPrice": null
+  },
+  {
+    "id": "changing_cells_temp",
+    "name": "Changing Cells",
+    "effect": "Whenever you play a random-paint card, reduce the cost of a random card in your hand by 5 Gold.",
+    "upgrade": "Whenever you play a random-paint card, reduce the cost of a random card in your hand by 8 Gold.",
+    "art": "assets/relics/changing_cells_temp.png",
+    "rarity": "Common",
+    "sources": [
+      "Treasure"
+    ],
     "shopPrice": null
   },
   {
@@ -642,6 +666,18 @@ const gameRelics = [
     "shopPrice": 100
   },
   {
+    "id": "neat_brush_temp",
+    "name": "Neat Brush",
+    "effect": "Whenever you play a random-paint card, paint 2 additional random cells.",
+    "upgrade": "Whenever you play a random-paint card, paint 4 additional random cells.",
+    "art": "assets/relics/neat_brush_temp.png",
+    "rarity": "Rare",
+    "sources": [
+      "Elite battle"
+    ],
+    "shopPrice": null
+  },
+  {
     "sources": [
       "Shop"
     ],
@@ -738,6 +774,30 @@ const gameRelics = [
     "effect": "After the opening mulligan, draw 2 additional cards at the start of each battle. Increase maximum hand size by 1.",
     "upgrade": "Draw 2 additional cards after the mulligan. Maximum hand size is increased by 2.",
     "art": "assets/relics/additional_draw_3.png",
+    "shopPrice": null
+  },
+  {
+    "id": "savings_account",
+    "name": "Savings Account",
+    "effect": "At the end of battle, gain 12% of the Gold you spent during that battle.",
+    "upgrade": "At the end of battle, gain 20% of the Gold you spent during that battle.",
+    "art": "assets/relics/savings_account.png",
+    "rarity": "Rare",
+    "sources": [
+      "Elite battle"
+    ],
+    "shopPrice": null
+  },
+  {
+    "id": "shield_pile_temp",
+    "name": "Shield Pile",
+    "effect": "The first time each of your cells reaches 5 Defense in a battle, it gains 1 additional Defense.",
+    "upgrade": "The first time each of your cells reaches 4 Defense in a battle, it gains 1 additional Defense.",
+    "art": "assets/relics/shield_pile_temp.png",
+    "rarity": "Common",
+    "sources": [
+      "Treasure"
+    ],
     "shopPrice": null
   },
   {
@@ -909,6 +969,18 @@ const gameRelics = [
     "effect": "Whenever you play an Option Card, gain 2 Gold.",
     "upgrade": "Whenever you play an Option Card, gain 4 Gold.",
     "art": "assets/relics/ted_writing_pen_temp.png",
+    "shopPrice": null
+  },
+  {
+    "id": "veteran_armor_temp",
+    "name": "Veteran\u2019s Armor",
+    "effect": "Once per battle, gain 45 Gold after gaining a total of 80 Defense.",
+    "upgrade": "Once per battle, gain 65 Gold after gaining a total of 80 Defense.",
+    "art": "assets/relics/veteran_armor_temp.png",
+    "rarity": "Rare",
+    "sources": [
+      "Elite battle"
+    ],
     "shopPrice": null
   },
   {

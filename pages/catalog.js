@@ -2,7 +2,7 @@ const relics = gameRelics.map(relic => ({
   ...relic,
   owner: characters.find(character => character.relicId === relic.id)
 }));
-const catalogFilters = { cards: { rarity: '', owner: '', character: '', type: '' }, relics: { rarity: '', minPrice: '', maxPrice: '', source: '' }, enemies: { world: '', type: '' } };
+const catalogFilters = { cards: { rarity: '', owner: '', character: '', type: '' }, relics: { rarity: '', minPrice: '', maxPrice: '', source: '' }, enemies: { world: '', type: '', sort: 'appearance' } };
 
 function filterSelect(page, key, label, choices, disabled = false) {
   const options = choices.map(([value, text]) =>

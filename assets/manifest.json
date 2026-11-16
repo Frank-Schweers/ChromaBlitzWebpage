@@ -76,20 +76,12 @@
     "asset": "assets/enemies/blobber.png"
   },
   {
-    "source": "Art\\Art\\Enemies\\Chester\\chester.png",
-    "asset": "assets/enemies/chester.png"
-  },
-  {
     "source": "Art\\Art\\Enemies\\Citrina\\citrina.png",
     "asset": "assets/enemies/citrina.png"
   },
   {
     "source": "Art\\Art\\Enemies\\Flaura\\flaura.png",
     "asset": "assets/enemies/flaura.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\FlauraChester\\flaura_chester.png",
-    "asset": "assets/enemies/flaurachester.png"
   },
   {
     "source": "Art\\Art\\Enemies\\Gemi\\gemi.png",
@@ -1110,5 +1102,73 @@
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\golden_egg_temp.png",
     "asset": "assets/consumables/golden_egg_temp.png"
+  },
+  {
+    "source": "assets/relics/changing_cells_temp.png",
+    "asset": "assets/relics/changing_cells_temp.png"
+  },
+  {
+    "source": "assets/relics/neat_brush_temp.png",
+    "asset": "assets/relics/neat_brush_temp.png"
+  },
+  {
+    "source": "assets/relics/shield_pile_temp.png",
+    "asset": "assets/relics/shield_pile_temp.png"
+  },
+  {
+    "source": "assets/relics/veteran_armor_temp.png",
+    "asset": "assets/relics/veteran_armor_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Icons\\blue_coin.png",
+    "asset": "assets/relics/blue_key.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\piggy_bank.png",
+    "asset": "assets/relics/savings_account.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Chester\\chester_portrait.png",
+    "asset": "assets/enemies/chester.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\FlauraChester\\flaura_chester_portrait.png",
+    "asset": "assets/enemies/flaurachester.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Chester\\Frames",
+    "asset": "assets/enemies/animated/chester.png",
+    "sequence": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      0,
+      0,
+      0,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "fps": 11
   }
 ]

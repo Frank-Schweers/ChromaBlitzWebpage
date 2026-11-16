@@ -2,7 +2,7 @@ const enemyListNames = { citrina: 'Citrina', flaurachester: 'Flaura Chester' };
 const enemies = Object.entries(enemyDetails).map(([id, info]) => ({
   id, name: enemyListNames[id] || info.name
 }));
-const animatedEnemies = new Set(['blobber', 'ted', 'flaura', 'snek', 'mossy', 'mayple']);
+const animatedEnemies = new Set(['chester', 'blobber', 'ted', 'flaura', 'snek', 'mossy', 'mayple']);
 function enemyPortrait(enemy, detailView = false) {
   if (detailView && animatedEnemies.has(enemy.id)) {
     return `<div class="portrait"><picture>
@@ -18,9 +18,17 @@ const enemyTypes = {
 };
 
 function enemyResults() {
-  const {world, type} = catalogFilters.enemies;
+  const {world, type, sort} = catalogFilters.enemies;
   const matches = enemies.filter(({id}) =>
     (!world || enemyDetails[id].level === world) && (!type || (enemyTypes[id] || 'Normal') === type));
+  matches.sort((a, b) => {
+    const byName = a.name.localeCompare(b.name, 'en');
+    if (sort === 'name') return byName;
+    const first = enemyDetails[a.id];
+    const second = enemyDetails[b.id];
+    return Number(first.level) - Number(second.level) ||
+      parseInt(first.floors, 10) - parseInt(second.floors, 10) || byName;
+  });
   const tiles = matches.map(entry => `<a class="character" href="#enemies/${entry.id}">
     ${enemyPortrait(entry)}<div class="tile-body"><h3>${entry.name}</h3>
     <p>World ${enemyDetails[entry.id].level} · ${enemyTypes[entry.id] || 'Normal'}</p></div></a>`);
@@ -53,5 +61,6 @@ function enemyPage(enemy) {
     `<div class="catalog-filters" data-catalog="enemies">
       ${filterSelect('enemies', 'world', 'World', [['', 'All worlds'], ['1', 'World 1'], ['2', 'World 2']])}
       ${filterSelect('enemies', 'type', 'Type', [['', 'All types'], ['Normal', 'Normal'], ['Elite', 'Elite'], ['Boss', 'Boss']])}
+      ${filterSelect('enemies', 'sort', 'Sort by', [['appearance', 'Appearance order'], ['name', 'Name (A–Z)']])}
     </div><section id="catalog-results">${enemyResults()}</section>`;
 }

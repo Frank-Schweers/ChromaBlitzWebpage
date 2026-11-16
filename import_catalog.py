@@ -39,7 +39,7 @@ for key,block in entries('Relics/RelicCatalogData.cs','RelicCatalog').items():
     assert sources, name
     price = re.search(r'RelicSource\.\w+(?:\s*\|\s*RelicSource\.\w+)*\s*,\s*(\d+)\s*\)', block)
     shop_price = int(price[1]) if 'Shop' in sources else None
-    relics.append(dict(shopPrice=shop_price,sources=sources,id=path.split('/')[-1],name=name,rarity="Mythic" if rarity=="StageStarting" else rarity,effect=effect,upgrade=upgrade,art=art))
+    relics.append(dict(shopPrice=shop_price,sources=sources,id={'SavingsAccountId': 'savings_account', 'BlueKeyId': 'blue_key'}.get(key, path.split('/')[-1]),name=name,rarity="Mythic" if rarity=="StageStarting" else rarity,effect=effect,upgrade=upgrade,art=art))
 crystal_source = read('Relics/CrystalCatalog.cs')
 crystal_ids = dict(re.findall(r'const string (\w+) = "([^"]+)"', crystal_source))
 for key, name, effect, resource in re.findall(
