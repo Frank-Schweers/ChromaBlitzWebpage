@@ -6,7 +6,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/fifty_gold_coin_temp.png",
+    "art": "assets/cards/fifty_gold_coin.png",
     "effect": "Gain 50[[gold]]\nPermanently remove this Card from your Deck",
     "exhaust": "Always",
     "upgrade": {
@@ -25,7 +25,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Potti",
     "type": "Option",
-    "art": "assets/cards/appetite_temp.png",
+    "art": "assets/cards/appetite.png",
     "effect": "Remove random Cells until failure\nChance: 100%, -4 points per removal",
     "exhaust": "None",
     "upgrade": {
@@ -44,15 +44,15 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/appraisal_temp.png",
-    "effect": "If you have gained 100[[gold]] this battle, draw 2 Cards",
+    "art": "assets/cards/appraisal.png",
+    "effect": "Card/relic Gold this battle \u2265 100[[gold]]\nDraw 2 cards",
     "exhaust": "None",
     "upgrade": {
       "cost": 10,
       "segments": [
-        "If you have gained 100[[gold]] this battle, draw ",
+        "Card/relic Gold this battle \u2265 100[[gold]]\nDraw ",
         "3",
-        " Cards"
+        " cards"
       ]
     }
   },
@@ -80,7 +80,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/barrier_crash_temp.png",
+    "art": "assets/cards/barrier_crash.png",
     "effect": "Spend all [[armor]] on your Cells in [[cross]](1)\nPaint the 8 Cells around each Cell that spent [[armor]]",
     "exhaust": "None",
     "upgrade": {
@@ -97,7 +97,7 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Ryan",
     "type": "Paint",
-    "art": "assets/cards/barrier_strike_temp.png",
+    "art": "assets/cards/barrier_strike.png",
     "effect": "Spend all [[armor]] on an Own Cell\nPaint: [[square]]([[armor]] spent)",
     "exhaust": "Always",
     "upgrade": {
@@ -225,14 +225,14 @@ const gameCards = [
     "owner": "Juliana",
     "type": "Option",
     "art": "assets/cards/cats_paw.png",
-    "effect": "Gain 50[[gold]]\nNext Cat's Paw Cost +10 this battle",
+    "effect": "Gain 50[[gold]]\nThis battle: Next Cat's Paw Cost +10",
     "exhaust": "Always",
     "upgrade": {
       "cost": 0,
       "segments": [
         "Gain ",
         "70",
-        "[[gold]]\nNext Cat's Paw Cost +10 this battle"
+        "[[gold]]\nThis battle: Next Cat's Paw Cost +10"
       ]
     }
   },
@@ -262,7 +262,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/combo_supply_temp.png",
+    "art": "assets/cards/combo_supply.png",
     "effect": "If you have played at least 3 Cards this turn, draw 2 Cards",
     "exhaust": "Always",
     "upgrade": {
@@ -278,10 +278,10 @@ const gameCards = [
     "id": "Confusion",
     "name": "Confusion",
     "cost": 20,
-    "rarity": "Rare",
+    "rarity": "Advanced",
     "owner": "Greenzy",
     "type": "Paint",
-    "art": "assets/cards/confusion_temp.png",
+    "art": "assets/cards/confusion.png",
     "effect": "Paint: [[cross]](1)\nGive those Cells [[confusion]]",
     "exhaust": "None",
     "upgrade": {
@@ -330,6 +330,17 @@ const gameCards = [
     }
   },
   {
+    "id": "CrumpledPaper",
+    "name": "Crumpled Paper",
+    "cost": 10,
+    "rarity": "Special",
+    "owner": "Shared",
+    "type": "Evil",
+    "art": "assets/cards/crumpled_paper.png",
+    "effect": "This battle: Your next Crumpled Paper costs 5[[gold]] more.",
+    "exhaust": "Always"
+  },
+  {
     "id": "Dot",
     "name": "Dab",
     "cost": 0,
@@ -355,7 +366,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Evil",
-    "art": "assets/cards/dead_flaura.png",
+    "art": "assets/cards/dead_flaura_v2.png",
     "effect": "On use: [[exhaust]] all copies in Hand/Draw/Discard\nCost +5[[gold]] this run\nTurn end: each Hand copy \u2192 2 in Discard",
     "exhaust": "Always"
   },
@@ -383,7 +394,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/defense_transfer_temp.png",
+    "art": "assets/cards/defense_transfer.png",
     "effect": "Move all [[armor]] from one of your Cells to another of your Cells",
     "exhaust": "None",
     "upgrade": {
@@ -402,7 +413,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/defensive_stance_temp.png",
+    "art": "assets/cards/defensive_stance.png",
     "effect": "Until your next Turn starts:\nWhenever an Enemy captures one of your Cells, give [[armor]] +1 to 1 random Own Cells",
     "exhaust": "None",
     "upgrade": {
@@ -457,7 +468,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Potti",
     "type": "Option",
-    "art": "assets/cards/digestion_temp.png",
+    "art": "assets/cards/digestion.png",
     "effect": "Gain 5[[gold]] per Relic you own",
     "exhaust": "Always",
     "upgrade": {
@@ -476,7 +487,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Greenzy",
     "type": "Paint",
-    "art": "assets/cards/dispersed_paint_temp.png",
+    "art": "assets/cards/dispersed_paint.png",
     "effect": "Paint up to 4 random Cells that are not orthogonally adjacent to each other",
     "exhaust": "None",
     "upgrade": {
@@ -504,13 +515,24 @@ const gameCards = [
     }
   },
   {
+    "id": "EmptyCan",
+    "name": "Empty Can",
+    "cost": 15,
+    "rarity": "Special",
+    "owner": "Shared",
+    "type": "Evil",
+    "art": "assets/cards/empty_can.png",
+    "effect": "No effect.",
+    "exhaust": "None"
+  },
+  {
     "id": "FanDance",
     "name": "Fan Dance",
     "cost": 65,
     "rarity": "Advanced",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/fan_dance_temp.png",
+    "art": "assets/cards/fan_dance.png",
     "effect": "Give all your Cells [[confusion]] until your next Turn starts",
     "exhaust": "Always",
     "upgrade": {
@@ -527,7 +549,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Shared",
     "type": "Paint",
-    "art": "assets/cards/fill_temp.png",
+    "art": "assets/cards/fill.png",
     "effect": "Paint the selected area if it is fully enclosed only by your Cells",
     "exhaust": "None",
     "upgrade": {
@@ -546,7 +568,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/fix_it.png",
+    "art": "assets/cards/fix_it_v2.png",
     "effect": "Give Fixed to an Own Cell",
     "exhaust": "Always",
     "upgrade": {
@@ -599,7 +621,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/gold_bar_temp.png",
+    "art": "assets/cards/gold_bar.png",
     "effect": "Gain 100[[gold]]\nPermanently remove this Card from your Deck",
     "exhaust": "Always",
     "upgrade": {
@@ -635,7 +657,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/guardian_temp.png",
+    "art": "assets/cards/guardian.png",
     "effect": "Give all your Cells [[armor]] +1",
     "exhaust": "None",
     "upgrade": {
@@ -652,7 +674,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Evil",
-    "art": "assets/cards/guilt.png",
+    "art": "assets/cards/guilt_v2.png",
     "effect": "While in Hand:\nNo [[gold]] from the first claim each Turn\nUnplayable",
     "exhaust": "None"
   },
@@ -680,15 +702,15 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Ivan",
     "type": "Option",
-    "art": "assets/cards/hydration_temp.png",
-    "effect": "Reduce the Cost of an upgraded Card in your Hand by 5[[gold]] this battle",
+    "art": "assets/cards/hydration.png",
+    "effect": "This battle: Reduce the Cost of an upgraded Card in your Hand by 5[[gold]]",
     "exhaust": "None",
     "upgrade": {
       "cost": 0,
       "segments": [
-        "Reduce the Cost of an upgraded Card in your Hand by ",
+        "This battle: Reduce the Cost of an upgraded Card in your Hand by ",
         "10",
-        "[[gold]] this battle"
+        "[[gold]]"
       ]
     }
   },
@@ -716,7 +738,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/improvisation_temp.png",
+    "art": "assets/cards/improvisation.png",
     "effect": "This battle: Each turn, the first time you play each Card created during this battle, draw 1 Card",
     "exhaust": "Always",
     "upgrade": {
@@ -753,14 +775,14 @@ const gameCards = [
     "owner": "Ivan",
     "type": "Option",
     "art": "assets/cards/kettlebell.png",
-    "effect": "Upgrade 1 other Card in your Hand for this battle",
+    "effect": "This battle: Upgrade 1 other Card in your Hand",
     "exhaust": "None",
     "upgrade": {
       "cost": 10,
       "segments": [
-        "Upgrade ",
+        "This battle: Upgrade ",
         "all",
-        " other Cards in your Hand for this battle"
+        " other Cards in your Hand"
       ]
     }
   },
@@ -771,7 +793,7 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Potti",
     "type": "Option",
-    "art": null,
+    "art": "assets/cards/let_me_cook.png",
     "effect": "Create 1 random consumable",
     "exhaust": "Always",
     "upgrade": {
@@ -805,7 +827,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/loose_change.png",
+    "art": "assets/cards/loose_change_temp.png",
     "effect": "Gain 4[[gold]] per 0-Cost Card played this Turn",
     "exhaust": "Always",
     "upgrade": {
@@ -896,7 +918,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Potti",
     "type": "Paint",
-    "art": "assets/cards/mud_splash_temp.png",
+    "art": "assets/cards/mud_splash.png",
     "effect": "Remove [[square]](3)\nThen choose an area to paint [[square]](3)",
     "exhaust": "None",
     "upgrade": {
@@ -909,19 +931,19 @@ const gameCards = [
   {
     "id": "MultiplyingSpray",
     "name": "Multiplying Spray",
-    "cost": 35,
+    "cost": 45,
     "rarity": "Legendary",
     "owner": "Shared",
     "type": "Paint",
-    "art": "assets/cards/multiplying_spray_temp.png",
-    "effect": "Paint 3 random Cells\nThis run: Your next Multiplying Spray paints 1 more Cell",
+    "art": "assets/cards/multiplying_spray.png",
+    "effect": "Paint 3 random Cells\nFor this run, this card paints +1 more cells after each use",
     "exhaust": "Always",
     "upgrade": {
-      "cost": 35,
+      "cost": 45,
       "segments": [
-        "Paint 3 random Cells\nThis run: Your next Multiplying Spray paints ",
+        "Paint 3 random Cells\nFor this run, this card paints +",
         "2",
-        " more Cells"
+        " more cells after each use"
       ]
     }
   },
@@ -950,14 +972,14 @@ const gameCards = [
     "owner": "Ivan",
     "type": "Option",
     "art": "assets/cards/new_exploration_temp.png",
-    "effect": "Choose 1 of 3 random Cards from all pools\nAdd it to your Hand with a 10[[gold]] discount this battle",
+    "effect": "Choose 1 of 3 random Cards from all pools\nAdd it to your Hand\nThis battle: It costs 10[[gold]] less",
     "exhaust": "None",
     "upgrade": {
       "cost": 20,
       "segments": [
         "Choose 1 of ",
         "5",
-        " random Cards from all pools\nAdd it to your Hand with a 10[[gold]] discount this battle"
+        " random Cards from all pools\nAdd it to your Hand\nThis battle: It costs 10[[gold]] less"
       ]
     }
   },
@@ -968,7 +990,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Ivan",
     "type": "Option",
-    "art": "assets/cards/over_here_temp.png",
+    "art": "assets/cards/over_here.png",
     "effect": "Add 3 Signal Flags to your Hand\nThe created Cards have [[exhaust]]",
     "exhaust": "None",
     "upgrade": {
@@ -1006,7 +1028,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Ivan",
     "type": "Option",
-    "art": "assets/cards/perfection_temp.png",
+    "art": "assets/cards/perfection.png",
     "effect": "Paint 1 random Cell per upgraded Card played this turn",
     "exhaust": "Always",
     "upgrade": {
@@ -1025,7 +1047,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Ryan",
     "type": "Paint",
-    "art": "assets/cards/piercing_paint_temp.png",
+    "art": "assets/cards/piercing_paint.png",
     "effect": "Remove all Enemy [[armor]] in [[square]](3)\nPaint that Area",
     "exhaust": "None",
     "upgrade": {
@@ -1036,13 +1058,24 @@ const gameCards = [
     }
   },
   {
+    "id": "PlasticBag",
+    "name": "Plastic Bag",
+    "cost": 0,
+    "rarity": "Special",
+    "owner": "Shared",
+    "type": "Evil",
+    "art": "assets/cards/plastic_bag.png",
+    "effect": "Randomly [[exhaust]] another non-Evil card in your hand.",
+    "exhaust": "Always"
+  },
+  {
     "id": "Poise",
     "name": "Poise",
     "cost": 0,
     "rarity": "Rare",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/poise_temp.png",
+    "art": "assets/cards/poise.png",
     "effect": "Cost: 5% of your [[gold]]\nNext turn start: gain 125% of [[gold]] paid",
     "exhaust": "Always",
     "upgrade": {
@@ -1061,7 +1094,7 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/portable_shop_temp.png",
+    "art": "assets/cards/portable_shop.png",
     "effect": "Offer 1 random shop Card, Relic and Consumable each\nBuy 1 for 100% of its shop price\nThis battle: Portable Shop costs +35[[gold]] after each use",
     "exhaust": "Always",
     "upgrade": {
@@ -1080,8 +1113,8 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/preserve_temp.png",
-    "effect": "Reserve another Card in your Hand\nReturn it next Turn with a Cost of 0 this battle",
+    "art": "assets/cards/preserve.png",
+    "effect": "Reserve another Card in your Hand\nReturn it next Turn\nThis battle: Its Cost becomes 0",
     "exhaust": "Always",
     "upgrade": {
       "cost": 10,
@@ -1148,7 +1181,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Greenzy",
     "type": "Paint",
-    "art": "assets/cards/raindrops_temp.png",
+    "art": "assets/cards/raindrops.png",
     "effect": "Paint: 1 Cell\n70% chance to paint [[random]](1)\nRepeat until failure",
     "exhaust": "None",
     "upgrade": {
@@ -1186,15 +1219,15 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/reuse_temp.png",
-    "effect": "Repeat your next Card 1 extra time\nExcludes permanent Card additions/removals",
+    "art": "assets/cards/reuse.png",
+    "effect": "Repeat your next Card 1 extra time\nDoes not stack\nExcludes Replay and permanent Card additions/removals",
     "exhaust": "Always",
     "upgrade": {
       "cost": 40,
       "segments": [
         "Repeat your next Card ",
         "2",
-        " extra times\nExcludes permanent Card additions/removals"
+        " extra times\nDoes not stack\nExcludes Replay and permanent Card additions/removals"
       ]
     }
   },
@@ -1205,7 +1238,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/retreat_temp.png",
+    "art": "assets/cards/retreat.png",
     "effect": "Draw 1 Card",
     "exhaust": "Always",
     "upgrade": {
@@ -1224,8 +1257,8 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Greenzy",
     "type": "Option",
-    "art": "assets/cards/rigged_luck_temp.png",
-    "effect": "This turn: Random paint prioritizes Enemy Cells without Spread",
+    "art": "assets/cards/rigged_luck.png",
+    "effect": "Draw 1 Card\nThis turn: Random paint prioritizes Enemy Cells without Spread",
     "exhaust": "None",
     "upgrade": {
       "cost": 25,
@@ -1241,7 +1274,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/ripen_temp.png",
+    "art": "assets/cards/ripen.png",
     "effect": "This battle: Transform your other hand cards into random cards one rarity higher.\nThey cost 5[[gold]] less.",
     "exhaust": "Always",
     "upgrade": {
@@ -1260,7 +1293,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/roar_temp.png",
+    "art": "assets/cards/roar.png",
     "effect": "Spend all [[armor]] on your Cells in [[cross]](1)\nGain 5[[gold]] per [[armor]] spent",
     "exhaust": "Always",
     "upgrade": {
@@ -1279,7 +1312,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Shared",
     "type": "Paint",
-    "art": "assets/cards/rotating_square_temp.png",
+    "art": "assets/cards/rotating_square.png",
     "effect": "Paint: [[square]](2)\nThe center rotates in 90\u00b0 steps while hovering",
     "exhaust": "None",
     "upgrade": {
@@ -1296,7 +1329,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Potti",
     "type": "Option",
-    "art": "assets/cards/savor_temp.png",
+    "art": "assets/cards/savor.png",
     "effect": "Gain 1[[gold]] per Cell removed this battle",
     "exhaust": "Always",
     "upgrade": {
@@ -1328,13 +1361,24 @@ const gameCards = [
     }
   },
   {
+    "id": "ScrapMetal",
+    "name": "Scrap Metal",
+    "cost": 35,
+    "rarity": "Special",
+    "owner": "Shared",
+    "type": "Evil",
+    "art": "assets/cards/scrap_metal.png",
+    "effect": "Drawn first from the draw pile.",
+    "exhaust": "Always"
+  },
+  {
     "id": "Scurry",
     "name": "Scurry",
     "cost": 40,
     "rarity": "Advanced",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/scurry_temp.png",
+    "art": "assets/cards/scurry.png",
     "effect": "Add 2 Retreats to your Hand",
     "exhaust": "None",
     "upgrade": {
@@ -1391,7 +1435,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/shopping_time_temp.png",
+    "art": "assets/cards/shopping_time.png",
     "effect": "Choose 1 of 3 random Cards to add to your Hand",
     "exhaust": "None",
     "upgrade": {
@@ -1448,7 +1492,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/hachipo_smelt_temp.png",
+    "art": "assets/cards/hachipo_smelt.png",
     "effect": "Add 1 random Fleeting card to your hand",
     "exhaust": "Always",
     "upgrade": {
@@ -1467,7 +1511,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Potti",
     "type": "Paint",
-    "art": "assets/cards/solitary_gourmet_temp.png",
+    "art": "assets/cards/solitary_gourmet.png",
     "effect": "Paint: [[square]](3) once per Consumable used this battle",
     "exhaust": "None",
     "upgrade": {
@@ -1484,7 +1528,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/keep_spending_temp.png",
+    "art": "assets/cards/keep_spending.png",
     "effect": "This battle: Each base-0[[gold]] Card adds 5[[gold]] discount to your next Card with base Cost > 0",
     "exhaust": "Always",
     "upgrade": {
@@ -1499,15 +1543,15 @@ const gameCards = [
   {
     "id": "TerritoryExpansion",
     "name": "Spread",
-    "cost": 50,
-    "rarity": "Advanced",
+    "cost": 60,
+    "rarity": "Rare",
     "owner": "Greenzy",
     "type": "Option",
-    "art": "assets/cards/territory_expansion_temp.png",
+    "art": "assets/cards/territory_expansion.png",
     "effect": "Paint all orthogonal neighbors of your current Cells",
     "exhaust": "None",
     "upgrade": {
-      "cost": 40,
+      "cost": 50,
       "segments": [
         ""
       ]
@@ -1537,7 +1581,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Colby",
     "type": "Option",
-    "art": "assets/cards/stockpile_temp.png",
+    "art": "assets/cards/stockpile.png",
     "effect": "Choose 1 Card from your Draw Pile to set aside\nAdd it to your Hand at the start of your next Turn",
     "exhaust": "None",
     "upgrade": {
@@ -1554,7 +1598,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/stone_fragment.png",
+    "art": "assets/cards/stone_fragment_v2.png",
     "effect": "Selected Enemy Cell \u2192 Neutral",
     "exhaust": "None",
     "upgrade": {
@@ -1573,7 +1617,7 @@ const gameCards = [
     "rarity": "Special",
     "owner": "Shared",
     "type": "Evil",
-    "art": "assets/cards/stoner_soul.png",
+    "art": "assets/cards/stoner_soul_v2.png",
     "effect": "While in Hand:\nCannot gain [[armor]]",
     "exhaust": "None"
   },
@@ -1584,7 +1628,7 @@ const gameCards = [
     "rarity": "Common",
     "owner": "Potti",
     "type": "Option",
-    "art": "assets/cards/strip_undercoat_temp.png",
+    "art": "assets/cards/strip_undercoat.png",
     "effect": "Neutralize your Cells in [[cross]](2)\nDraw 1 Card",
     "exhaust": "None",
     "upgrade": {
@@ -1620,7 +1664,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/take_wing_temp.png",
+    "art": "assets/cards/take_wing.png",
     "effect": "Flee this battle without rewards\nPermanently remove this Card from your Deck\nCannot be used in boss battles",
     "exhaust": "Always",
     "upgrade": {
@@ -1636,8 +1680,8 @@ const gameCards = [
     "cost": 5,
     "rarity": "Advanced",
     "owner": "Greenzy",
-    "type": "Option",
-    "art": "assets/cards/takeover_temp.png",
+    "type": "Paint",
+    "art": "assets/cards/takeover.png",
     "effect": "Paint 3 random Enemy Cells",
     "exhaust": "None",
     "upgrade": {
@@ -1656,7 +1700,7 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Colby",
     "type": "Paint",
-    "art": "assets/cards/teamwork_temp.png",
+    "art": "assets/cards/teamwork.png",
     "effect": "Paint: [[cross]](1) once per Card drawn from your Deck this Turn",
     "exhaust": "Always",
     "upgrade": {
@@ -1690,8 +1734,8 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Greenzy",
     "type": "Option",
-    "art": "assets/cards/purifying_paint.png",
-    "effect": "This battle, Cells painted by random-paint Cards have a 20% chance to gain a random effect",
+    "art": "assets/cards/transmutation_temp.png",
+    "effect": "This battle: Cells painted by random-paint Cards have a 20% chance to gain a random effect",
     "exhaust": "Always",
     "upgrade": {
       "cost": 40,
@@ -1707,7 +1751,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Ivan",
     "type": "Option",
-    "art": "assets/cards/treadmill_temp.png",
+    "art": "assets/cards/treadmill.png",
     "effect": "Draw until your Hand is full",
     "exhaust": "None",
     "upgrade": {
@@ -1724,7 +1768,7 @@ const gameCards = [
     "rarity": "Advanced",
     "owner": "Ryan",
     "type": "Option",
-    "art": "assets/cards/triple_shield_temp.png",
+    "art": "assets/cards/triple_shield.png",
     "effect": "Give one of your Cells [[armor]] +3",
     "exhaust": "None",
     "upgrade": {
@@ -1741,7 +1785,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Ivan",
     "type": "Paint",
-    "art": "assets/cards/trust_me_temp.png",
+    "art": "assets/cards/trust_me.png",
     "effect": "Paint: 1 Cell + [[random]](4)\nGive the painted Own Cells [[flag]]",
     "exhaust": "None",
     "upgrade": {
@@ -1754,13 +1798,32 @@ const gameCards = [
     }
   },
   {
+    "id": "TurnTheTables",
+    "name": "Turn the Tables",
+    "cost": 90,
+    "rarity": "Legendary",
+    "owner": "Shared",
+    "type": "Option",
+    "art": "assets/cards/turn_the_tables_temp.png",
+    "effect": "Reassign each owned Cell: 50% chance to become yours, otherwise it belongs to a random enemy",
+    "exhaust": "None",
+    "upgrade": {
+      "cost": 90,
+      "segments": [
+        "Reassign each owned Cell: ",
+        "60",
+        "% chance to become yours, otherwise it belongs to a random enemy"
+      ]
+    }
+  },
+  {
     "id": "TwinStrokes",
     "name": "Twin Strokes",
     "cost": 15,
     "rarity": "Rare",
     "owner": "Shared",
     "type": "Paint",
-    "art": "assets/cards/twin_strokes_temp.png",
+    "art": "assets/cards/twin_strokes.png",
     "effect": "Paint a 1\u00d75 line, then choose a 1\u00d73 line\nChoose an Own Cell to paint vertically",
     "exhaust": "None",
     "upgrade": {
@@ -1777,15 +1840,15 @@ const gameCards = [
     "rarity": "Legendary",
     "owner": "Shared",
     "type": "Option",
-    "art": "assets/cards/ultrasound_temp.png",
-    "effect": "Return up to 1 random Cards played last turn from your discard pile to your Hand\nTheir Cost becomes 125% this battle",
+    "art": "assets/cards/ultrasound.png",
+    "effect": "Return up to 1 random Cards played last turn from your discard pile to your Hand\nThis battle: Their Cost becomes 125%",
     "exhaust": "Always",
     "upgrade": {
       "cost": 30,
       "segments": [
         "Return up to ",
         "3",
-        " random Cards played last turn from your discard pile to your Hand\nTheir Cost becomes 125% this battle"
+        " random Cards played last turn from your discard pile to your Hand\nThis battle: Their Cost becomes 125%"
       ]
     }
   },
@@ -1796,7 +1859,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Juliana",
     "type": "Option",
-    "art": "assets/cards/vault_temp.png",
+    "art": "assets/cards/vault.png",
     "effect": "Add a Gold Bar to your Deck",
     "exhaust": "Always",
     "upgrade": {
@@ -1814,14 +1877,14 @@ const gameCards = [
     "owner": "Ivan",
     "type": "Option",
     "art": "assets/cards/warm_up_temp.png",
-    "effect": "Upgraded Cards in your Deck cost 5 less this battle",
+    "effect": "This battle: Upgraded Cards in your Deck cost 5 less",
     "exhaust": "Always",
     "upgrade": {
       "cost": 5,
       "segments": [
-        "Upgraded Cards in your Deck cost ",
+        "This battle: Upgraded Cards in your Deck cost ",
         "10",
-        " less this battle"
+        " less"
       ]
     }
   },
@@ -1832,7 +1895,7 @@ const gameCards = [
     "rarity": "Rare",
     "owner": "Greenzy",
     "type": "Option",
-    "art": "assets/cards/whim_temp.png",
+    "art": "assets/cards/whim.png",
     "effect": "This battle: Random-paint Cards paint 1 extra random Cell",
     "exhaust": "Always",
     "upgrade": {

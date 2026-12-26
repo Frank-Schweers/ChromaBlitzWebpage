@@ -1,6 +1,7 @@
 const tavernGuests = [
   {
     "id": "ted",
+    "world": "1",
     "name": "Ted",
     "description": "This young squirrel knows everyone in Animal Village. Pull up a chair and give him a chance to tell his own story.",
     "heading": "Story",
@@ -8,6 +9,7 @@ const tavernGuests = [
   },
   {
     "id": "flaura_no_arm",
+    "world": "1",
     "name": "Armless Flaura",
     "description": "Flaura has taken refuge in the tavern after losing a leaf. Return it to her and she will give you the Flaura Core.",
     "heading": "Story",
@@ -15,6 +17,7 @@ const tavernGuests = [
   },
   {
     "id": "card_smuggler",
+    "world": "1",
     "name": "Card Smuggler",
     "description": "This wary raccoon sells rare cards that the local shops seldom carry.",
     "heading": "Story",
@@ -22,6 +25,7 @@ const tavernGuests = [
   },
   {
     "id": "pickpocket",
+    "world": "1",
     "name": "Pickpocket",
     "description": "For a fee, he offers to steal valuables from the tavern owner or cards from the other guests.",
     "heading": "Story",
@@ -29,13 +33,23 @@ const tavernGuests = [
   },
   {
     "id": "chain_discounter",
+    "world": "1",
     "name": "Chain Discounter",
     "description": "Pay him to permanently lower the Gold cost of a card. He can discount the same card again.",
     "heading": "Dialogue",
     "text": "You there, hold on.\nInterested in a killer service?"
   },
   {
+    "id": "miriam",
+    "world": "2",
+    "name": "Miriam",
+    "description": "Meet Miriam at a World 2 tavern and challenge her to a game of last paint.",
+    "heading": "How to play",
+    "text": "Take turns painting 1 to 3 empty squares. Your picks must connect edge to edge. Paint the last empty square to win, even if Miriam painted more squares."
+  },
+  {
     "id": "gem_trader",
+    "world": "2",
     "name": "Crystal Merchant",
     "description": "In World 2, this merchant offers your first crystal for free. On later visits, he asks for Gold.",
     "heading": "Dialogue",
@@ -43,6 +57,7 @@ const tavernGuests = [
   },
   {
     "id": "mother_koala",
+    "world": "2",
     "name": "Mother Koala",
     "description": "She is looking for her baby. Bring them back together and she will thank you with Gold and Eucalyptus.",
     "heading": "Dialogue",

@@ -2,7 +2,7 @@ const relics = gameRelics.map(relic => ({
   ...relic,
   owner: characters.find(character => character.relicId === relic.id)
 }));
-const catalogFilters = { cards: { rarity: '', owner: '', character: '', type: '' }, relics: { rarity: '', minPrice: '', maxPrice: '', source: '' }, enemies: { world: '', type: '', sort: 'appearance' } };
+const catalogFilters = { cards: { search: '', rarity: '', owner: '', character: '', type: '' }, relics: { search: '', rarity: '', minPrice: '', maxPrice: '', source: '' }, guests: { world: '' }, enemies: { world: '', type: '', sort: 'appearance' } };
 
 function filterSelect(page, key, label, choices, disabled = false) {
   const options = choices.map(([value, text]) =>
@@ -11,6 +11,7 @@ function filterSelect(page, key, label, choices, disabled = false) {
 }
 
 function matchesFilters(item, filters) {
+  if (filters.search && !item.name.toLowerCase().includes(filters.search.trim().toLowerCase())) return false;
   if (filters.source && !item.sources.includes(filters.source)) return false;
   const hasMin = filters.minPrice !== undefined && filters.minPrice !== '';
   const hasMax = filters.maxPrice !== undefined && filters.maxPrice !== '';
@@ -26,6 +27,7 @@ function matchesFilters(item, filters) {
 
 function catalogResults(page) {
   if (page === 'enemies') return enemyResults();
+  if (page === 'guests') return guestResults();
   const isCard = page === 'cards';
   const items = isCard ? gameCards : relics;
   const matches = items.filter(item => matchesFilters(item, catalogFilters[page]));
@@ -40,6 +42,11 @@ function catalogResults(page) {
     (tiles.length ? `<div class="relic-grid">${tiles.join('')}</div>` : '<p>No entries match these filters.</p>');
 }
 
+function catalogSearch(page) {
+  const value = catalogFilters[page].search.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return `<label class="catalog-search" data-catalog="${page}">Search by name<input type="search" data-search="${page}" placeholder="Search ${page}…" value="${value}"></label>`;
+}
+
 function catalogPage(page) {
   const isCard = page === 'cards';
   const items = isCard ? gameCards : relics;
@@ -52,8 +59,8 @@ function catalogPage(page) {
   const characterChoices = [['', 'All'], ...characters.map(character => [character.name, character.name])];
   return heading('THE COLLECTION', title, items.length, title.toUpperCase()) +
     prototypeArtNotice +
-    `${isCard ? '' : '<div class="relic-browser">'}<div class="catalog-filters ${isCard ? '' : 'relic-sidebar'}" data-catalog="${page}">${rarity}${isCard ? filterSelect(page,'owner','Card pool',owners) + filterSelect(page, 'character', 'Character', characterChoices, catalogFilters.cards.owner !== 'Exclusive') + filterSelect(page,'type','Type',types) : relicFilters()}</div>
-     <section id="catalog-results">${catalogResults(page)}</section>${isCard ? '' : '</div>'}`;
+    `${isCard ? '' : '<div class="relic-browser">'}<div class="catalog-filters ${isCard ? '' : 'relic-sidebar'}" data-catalog="${page}">${rarity}${isCard ? filterSelect(page,'owner','Card pool',owners) + filterSelect(page, 'character', 'Character', characterChoices, catalogFilters.cards.owner !== 'Exclusive') + filterSelect(page,'type','Type',types) + catalogSearch(page) : relicFilters()}</div>
+     <div class="catalog-content">${isCard ? '' : `<div class="catalog-search-row">${catalogSearch(page)}</div>`}<section id="catalog-results">${catalogResults(page)}</section></div>${isCard ? '' : '</div>'}`;
 }
 
 function relicFilters() {
@@ -87,5 +94,12 @@ main.addEventListener('change', event => {
       character.value = '';
     }
   }
+  document.getElementById('catalog-results').innerHTML = catalogResults(page);
+});
+
+main.addEventListener('input', event => {
+  const page = event.target.dataset.search;
+  if (!page) return;
+  catalogFilters[page].search = event.target.value;
   document.getElementById('catalog-results').innerHTML = catalogResults(page);
 });

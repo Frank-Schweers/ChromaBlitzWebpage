@@ -8,7 +8,8 @@ const enemyDetails = {
     "passive": "Each turn, the area painted by your first Paint Card becomes its territory. The passive is consumed even if that card only removes Defense.",
     "patterns": [
       "Paints five random non-owned cells."
-    ]
+    ],
+    "type": "Normal"
   },
   "blobber": {
     "name": "Blobber",
@@ -19,19 +20,21 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints the full row or column that reclaims the most player cells."
-    ]
+    ],
+    "type": "Normal"
   },
   "chester": {
     "name": "Chester",
     "level": "1",
     "floors": "8\u201314",
     "ability": "Alternates between painting three 2x2 areas and painting one 1x7 line. Chester chooses the combination that produces the largest ownership advantage.",
-    "story": "Chester lives for the amusement of watching someone step on it and cry out in pain.",
+    "story": "There are some mean chestnut burrs in the forest, you know. They're called Chesters, and all they do is sit quietly on the ground. What makes them mean, you ask? Well, they say Chesters enjoy watching other animals step on them and yelp in pain.\nBut what if the Chesters really were just sitting there and the other animals gave them a nasty reputation for nothing?",
     "passive": "None",
     "patterns": [
       "Paints three 2\u00d72 areas one after another.",
       "Next turn: paints a 1\u00d77 line."
-    ]
+    ],
+    "type": "Normal"
   },
   "citrina": {
     "name": "Two Citrinas",
@@ -43,7 +46,8 @@ const enemyDetails = {
     "patterns": [
       "Paints a 2\u00d72 area.",
       "Paints a 1\u00d76 line."
-    ]
+    ],
+    "type": "Normal"
   },
   "flaura": {
     "name": "Flaura",
@@ -54,20 +58,22 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints a 3\u00d73 area. Prioritizes completely empty areas."
-    ]
+    ],
+    "type": "Normal"
   },
   "flaurachester": {
     "name": "Flaura & Chester",
     "level": "1",
     "floors": "11\u201314",
     "ability": "Flaura and Chester act separately. Flaura paints a 3x3 square, while Chester alternates between three 2x2 areas and one 1x7 line. An enemy is defeated when none of its own cells remain.",
-    "story": "Flaura remains obsessed with beauty. Chester remains obsessed with watching people step on it. Their partnership is going about as smoothly as expected.",
+    "story": "I wonder how Chester and Flaura ended up on the same team. Neither Chesters nor Flauras are much for making friends with other creatures. Could these two be mutants? From what I hear, they bicker quite a lot. Then again, what are true friends for if you can't have a scrap now and then?",
     "passive": "None",
     "patterns": [
       "Flaura paints a 3\u00d73 area.",
       "Chester paints three 2\u00d72 areas one after another.",
       "Chester alternates with a 1\u00d77 line."
-    ]
+    ],
+    "type": "Normal"
   },
   "gemi": {
     "name": "Gemi",
@@ -78,7 +84,8 @@ const enemyDetails = {
     "passive": "Every cell it paints has Spread.",
     "patterns": [
       "Paints a radius-1 cross. Every painted cell has Spread."
-    ]
+    ],
+    "type": "Normal"
   },
   "glider": {
     "name": "Glider",
@@ -89,20 +96,22 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Twice, paints a full row or column across gaps and sets its cells' Defense to 1."
-    ]
+    ],
+    "type": "Normal"
   },
   "grandmastar": {
     "name": "Grandmastar",
     "level": "2",
     "floors": "10\u201314",
-    "ability": "Cycles through three adaptive patterns: paints three 2x2 areas; paints a connected group of eight cells and grants each painted cell 1 Defense; then paints nine individual cells and gives the final painted cell Spread. While ahead it prioritizes neutral cells, and while tied or behind it prioritizes player cells. Its paint ignores player Defense and suppresses player Spread, but cannot capture Fixed cells.",
+    "ability": "Cycles through three adaptive patterns: paints five 2x2 areas; paints a connected group of eight cells and grants each painted cell 1 Defense; then paints nine individual cells and grants Spread on odd-numbered hits. The nine individual hits always prioritize player cells. For the first two patterns, it prioritizes neutral cells while ahead and player cells otherwise. Its paint ignores player Defense and suppresses player Spread, but cannot capture Fixed cells.",
     "story": "Grandmastar claims every move was calculated nine turns ago, including the moves it changes its mind about.",
     "passive": "Its paint ignores player Defense and suppresses player Spread. Fixed cells remain protected.",
     "patterns": [
-      "Paints three 2\u00d72 areas.",
+      "Paints five 2\u00d72 areas in sequence.",
       "Paints eight connected cells and grants them 1 Defense.",
-      "Paints nine individual cells; the final cell gains Spread."
-    ]
+      "Paints nine individual cells, prioritizing player cells. Hits 1, 3, 5, 7, and 9 grant Spread."
+    ],
+    "type": "Elite"
   },
   "hyperflaura": {
     "name": "Hyper Flaura",
@@ -115,7 +124,8 @@ const enemyDetails = {
       "Paints three 3\u00d73 areas one after another.",
       "Paints six 2\u00d72 areas one after another.",
       "Paints every non-owned cell surrounding its territory."
-    ]
+    ],
+    "type": "Boss"
   },
   "jemerald": {
     "name": "Jemerald",
@@ -126,7 +136,8 @@ const enemyDetails = {
     "passive": "At the start of its turn, every owned cell gains 1 Defense.",
     "patterns": [
       "Paints every non-owned orthogonal neighbor of its territory; every painted cell gains 1 Defense."
-    ]
+    ],
+    "type": "Normal"
   },
   "mayple": {
     "name": "Mayple",
@@ -137,7 +148,8 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Expands into every non-owned cell neighboring its territory."
-    ]
+    ],
+    "type": "Normal"
   },
   "megachester": {
     "name": "Mega Chester",
@@ -150,18 +162,20 @@ const enemyDetails = {
       "Paints two 3\u00d73 borders one after another.",
       "Then paints a 5\u00d75 border.",
       "Then paints a 7\u00d77 border."
-    ]
+    ],
+    "type": "Boss"
   },
   "megaflaura": {
     "name": "Mega Flaura",
     "level": "1",
     "floors": "7\u201314",
     "ability": "Paints two 3x3 squares on each turn. While Mega Flaura is alive, the player cannot play the same card type more than once during a single turn.",
-    "story": "Mega Flaura claims that becoming bigger has refined its sense of beauty. Everyone else suspects it has merely become louder.",
+    "story": "Remember those noisy Flauras? They say some of them eventually evolve into Mega Flauras. They're so taken with their own taste that they think they're elegant and refined. Most folks reckon evolving only made them louder.",
     "passive": "The same card type cannot be played twice in one turn.",
     "patterns": [
       "Paints two 3\u00d73 areas one after another."
-    ]
+    ],
+    "type": "Elite"
   },
   "megawendy": {
     "name": "Mega Wendy",
@@ -172,7 +186,8 @@ const enemyDetails = {
     "passive": "Steals 1 Gold whenever it captures one of your cells. Defeating it returns all Gold held this way.",
     "patterns": [
       "Paints seven separate 1\u00d72 areas, then fixes two of the painted cells."
-    ]
+    ],
+    "type": "Boss"
   },
   "moley": {
     "name": "Moley",
@@ -184,7 +199,8 @@ const enemyDetails = {
     "patterns": [
       "Installs 8 burrows, prioritizing cells that do not share a row or column with another burrow.",
       "Each burrow paints its most advantageous orthogonal ray to the edge, then disappears. Rays cross gaps."
-    ]
+    ],
+    "type": "Elite"
   },
   "mossy": {
     "name": "Mossy",
@@ -195,7 +211,8 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints a connected cluster of seven cells."
-    ]
+    ],
+    "type": "Normal"
   },
   "mushy": {
     "name": "Mushy",
@@ -206,20 +223,22 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints a full row or column. After the second paint, cells painted by both actions become Fixed."
-    ]
+    ],
+    "type": "Normal"
   },
   "papastar": {
     "name": "Papa Star",
     "level": "1",
     "floors": "7\u201314",
     "ability": "Papa Star does not lose when it has no cells, and claiming an empty cell for the first time grants only 3 Gold instead of 5 during this battle. It cycles through three actions: painting a full row and column plus a separate 4x4 area; granting 1 Defense to every owned cell; then consuming 1 Defense from defended cells to paint their orthogonal neighbors. Defeat it by filling the board while owning more cells than Papa Star.",
-    "story": "Nobody knows why a star was found in the forest instead of the sky. Apparently, Papa Star ran away to escape his wife's nagging.",
+    "story": "All sorts of things happen up in the sky, you know. I hear one father got so fed up with his wife's nagging that he ran away from home. Good heavens, he has kids and he's still out there wandering? Get ready to call his wife, would you? That way we can tell her where the old fellow is.",
     "passive": "Does not lose when all its cells are removed. First-claim Gold from empty cells is reduced to 3.",
     "patterns": [
       "Paints a full row and column, then a separate 4\u00d74 area.",
       "Grants 1 Defense to every owned cell.",
       "Consumes Defense to paint neighboring cells."
-    ]
+    ],
+    "type": "Elite"
   },
   "ribbit": {
     "name": "Ribbit",
@@ -230,18 +249,20 @@ const enemyDetails = {
     "passive": "Each player turn, the first 3 of its cells you capture each trigger a 2\u00d72 paint.",
     "patterns": [
       "Paints a 2\u00d72 area, then takes a random player cell and all orthogonally connected player cells."
-    ]
+    ],
+    "type": "Boss"
   },
   "ruby": {
     "name": "Ruby",
     "level": "2",
-    "floors": "4\u20139",
+    "floors": "3\u20139",
     "ability": "Paints the 2x2 area that best disrupts the player. The four cells in the center begin Fixed: they cannot be captured, neutralized, or removed. After the player completes two cards in a turn, Ruby immediately ends that turn.",
     "story": "Ruby thinks every good plan should be short, rigid, and over before anyone gets a third idea.",
     "passive": "Your turn ends after you play 2 cards.",
     "patterns": [
       "Paints a 2\u00d72 area."
-    ]
+    ],
+    "type": "Normal"
   },
   "shapira": {
     "name": "Shapira",
@@ -252,7 +273,8 @@ const enemyDetails = {
     "passive": "Attempts 3 uses from your Draw Pile. Paint Cards fully resolve and are discarded; missing Paint Cards Exhaust Option Cards.",
     "patterns": [
       "Shapira's pattern depends on the cards in your deck."
-    ]
+    ],
+    "type": "Normal"
   },
   "snek": {
     "name": "Snek",
@@ -263,18 +285,20 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints a 1\u00d75 line, then a 1\u00d73 line."
-    ]
+    ],
+    "type": "Normal"
   },
   "stoner": {
     "name": "Stoner",
     "level": "1",
     "floors": "9\u201314",
     "ability": "Paints an X-shaped pattern extending two cells diagonally from its center. Every Stoner-owned cell hit by the pattern finishes the action with 1 Defense. Its starting cells also begin with 1 Defense.",
-    "story": "Stoner believes that moving is an unnecessary habit invented by creatures that failed to find a comfortable place to sit.",
+    "story": "I hear the forest is full of rocks called Stoners, so lazy they don't even move. What's that? Rocks don't usually move? Hmm... I suppose the world's changed quite a bit. Anyway, Stoners reckon moving is for creatures that haven't found a comfortable spot. So, fancy going out and kicking a few rocks later?",
     "passive": "None",
     "patterns": [
       "Paints an X-shaped pattern. Every painted cell gains 1 Defense."
-    ]
+    ],
+    "type": "Normal"
   },
   "ted": {
     "name": "Ted",
@@ -286,7 +310,8 @@ const enemyDetails = {
     "patterns": [
       "Paints three cells in a line.",
       "Paints three cells in an L shape."
-    ]
+    ],
+    "type": "Normal"
   },
   "wendy": {
     "name": "Wendy",
@@ -297,6 +322,143 @@ const enemyDetails = {
     "passive": "None",
     "patterns": [
       "Paints five separate 1\u00d72 areas one after another."
-    ]
+    ],
+    "type": "Normal"
+  },
+  "trashmania": {
+    "name": "Trashmania",
+    "level": "2",
+    "floors": "15",
+    "ability": "At battle start, adds 10 random Trash cards to your draw pile. While you hold any Trash, your non-Evil cards cost 15 more Gold.",
+    "story": "Trashmania never leaves the cave without a bag of treasures.",
+    "type": "Boss",
+    "patterns": [
+      "Paints a full row or column and up to 10 additional player cells.",
+      "Adds 3 Crumpled Papers to your draw pile.",
+      "Permanently adds 1 Plastic Bag to your deck.",
+      "Paints one random 1\u00d73 line per Trash card in your hand, draw pile, and discard pile."
+    ],
+    "passive": "At battle start, adds 10 random Trash cards to your draw pile. While you hold any Trash, your non-Evil cards cost 15 more Gold."
+  },
+  "gemquartet": {
+    "name": "Gem Quartet",
+    "level": "2",
+    "floors": "8\u201314",
+    "ability": "Gemi, Jemerald, Amethy, and Ruby act in sequence with their individual patterns and passives. Defeat each territory to remove that enemy's action. Ruby ends the player's turn after two cards while alive, and Amethy steals the area painted by the first Paint Card each turn while alive.",
+    "story": "The four gems insist this formation is a perfectly balanced setting. Nobody volunteered to test that claim.",
+    "type": "Elite",
+    "patterns": [
+      "Gemi paints a radius-1 cross with Spread.",
+      "Jemerald fortifies its territory, then paints and defends every orthogonal neighbor.",
+      "Amethy paints five random non-owned cells.",
+      "Ruby paints a 2\u00d72 area."
+    ],
+    "passive": "Each gem acts separately. Removing its territory disables its action and passive."
+  },
+  "stonertrio": {
+    "name": "Three Stoners",
+    "level": "2",
+    "floors": "5\u201314",
+    "ability": "Three Stoners occupy separate territories. Each surviving Stoner paints one X-shaped pattern extending two cells diagonally from its center and grants 1 Defense to its own cells hit by the pattern. Their starting cells have 1 Defense.",
+    "story": "They finally found three comfortable places and now refuse to discuss which one is the best.",
+    "type": "Elite",
+    "patterns": [
+      "Each surviving Stoner paints an X. Every painted cell gains 1 Defense."
+    ],
+    "passive": "Only loses when every enemy territory is gone."
+  },
+  "bilby": {
+    "name": "Bilby",
+    "level": "2",
+    "floors": "4\u20138",
+    "ability": "Steals up to 4 random player cells, makes one stolen cell Fixed until the end of the next player turn, then paints a 2\u00d73 area.",
+    "story": "Bilby always remembers where it tucked away a little bit of paint.",
+    "type": "Normal",
+    "patterns": [
+      "Steals up to 4 random player cells. One stolen cell becomes Fixed until the end of the next player turn. Then paints a 2\u00d73 area."
+    ],
+    "passive": "None"
+  },
+  "spidey": {
+    "name": "Spidey",
+    "level": "2",
+    "floors": "10\u201314",
+    "ability": "After you finish playing a Paint Card, your turn ends. At the start of your turn, discard your hand and draw 4 cards instead of your usual draw.",
+    "story": "Spidey keeps spare paint in every corner of its web.",
+    "type": "Normal",
+    "patterns": [
+      "Paints a 3\u00d73 area.",
+      "Paints two 2\u00d72 areas in succession.",
+      "Paints a line of 7 cells."
+    ],
+    "passive": "After you finish playing a Paint Card, your turn ends. At the start of your turn, discard your hand and draw 4 cards instead of your usual draw."
+  },
+  "hallucyshroom": {
+    "name": "Hallucyshroom",
+    "level": "2",
+    "floors": "8\u201312",
+    "ability": "Its territory looks like yours on odd-numbered turns, starting on turn 1. It randomly chooses one of its two patterns each turn.",
+    "story": "Hallucyshroom never remembers which color it woke up wearing.",
+    "type": "Normal",
+    "patterns": [
+      "Paints 15 random cells.",
+      "Paints up to 5 random player cells, then a random 3\u00d73 area."
+    ],
+    "passive": "Its territory looks like yours on odd-numbered turns, starting on turn 1. It randomly chooses one of its two patterns each turn."
+  },
+  "shapiracitrinaquartet": {
+    "name": "Shapira & Citrina",
+    "level": "2",
+    "floors": "15",
+    "ability": "The surviving Shapiras take turns attempting three uses each from your Draw Pile. Paint Cards fully resolve and are discarded. Each missing Paint Card use Exhausts an Option Card from your Draw Pile if available. Each card Brush Relay would draw becomes an extra use. Each Citrina paints a 2\u00d72 area or a line of six cells while any allied territory remains.",
+    "story": "The Citrinas came with a plan. The Shapiras came to borrow yours.",
+    "type": "Boss",
+    "patterns": [
+      "Shapira's pattern depends on the cards in your deck.",
+      "Each Citrina can paint a 2\u00d72 area.",
+      "Each Citrina can paint a line of six cells."
+    ],
+    "passive": "As long as the group holds territory, both Citrinas keep acting even if they lose their own cells."
+  },
+  "sepirot": {
+    "name": "Sepirot",
+    "level": "1",
+    "floors": "12\u201314",
+    "ability": "Paints the middle column at the start of both the player's and Sepirot's turns. Chooses its most advantageous pattern.",
+    "story": "Sepirot keeps a firm grip on its trunk and reaches for anything touching its branches.",
+    "type": "Normal",
+    "patterns": [
+      "Paints each horizontal branch whose outer junction Sepirot owns.",
+      "Paints the outer columns linked through junctions Sepirot owns.",
+      "Takes ownership of player cells linked to the middle column through adjacent player cells."
+    ],
+    "passive": "Paints the middle column at the start of both the player's and Sepirot's turns."
+  },
+  "vanditfly": {
+    "name": "Banditfly",
+    "level": "1",
+    "floors": "11\u201314",
+    "ability": "",
+    "story": "Banditfly always looks for the best angle of attack.",
+    "type": "Normal",
+    "patterns": [
+      "Paints three diagonal lines in the / direction.",
+      "Paints three diagonal lines in the \\ direction.",
+      "Paints a 3\u00d73 area and steals up to 20 Gold from the player."
+    ],
+    "passive": "None"
+  },
+  "hopper": {
+    "name": "Hopper",
+    "level": "1",
+    "floors": "7",
+    "ability": "",
+    "story": "Hopper likes to keep one clearing within jumping distance of the other.",
+    "type": "Normal",
+    "patterns": [
+      "Paints a 4\u00d74 area.",
+      "Paints two 4\u00d74 areas. Uses this pattern after two uses of Pattern 1."
+    ],
+    "passive": "None"
   }
 };

@@ -1,0 +1,63 @@
+miriam-game {
+  display:grid;
+  grid-template-columns:minmax(0, 1.45fr) minmax(165px, 1fr);
+  align-items:center;
+  gap:16px;
+  margin-top:22px;
+  padding:clamp(12px, 1.4vw, 22px);
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--deep);
+}
+.mg-board {
+  display:grid;
+  grid-template:repeat(5,1fr) / repeat(5,1fr);
+  aspect-ratio:1;
+  padding:8.2%;
+  gap:1.67%;
+  background:url('../assets/guests/miriam-board.png') center/contain no-repeat;
+}
+miriam-game button {
+  border:0;
+  border-radius:6px;
+  font:inherit;
+  font-weight:bold;
+  padding:0;
+  color:var(--deep);
+}
+.mg-board button {
+  min-width:0;
+  min-height:0;
+  position:relative;
+  background:#fff4dc;
+  box-shadow:inset 0 0 0 2px #43233b;
+  transition:background .16s;
+}
+.mg-board button:disabled[data-state=""] { background:#d6c9b8 }
+.mg-board button[data-state="you"] { background:#91cf7a }
+.mg-board button[data-state="miriam"] { background:#bf94e3; transition-duration:.55s }
+.mg-board button[data-state="selected"], .mg-board button:enabled:hover {
+  background:#ffdb72;
+  box-shadow:inset 0 0 0 3px #ee9b24;
+}
+.mg-board button img { position:absolute; inset:8%; width:84%; height:84%; object-fit:contain }
+.mg-label { color:var(--lime); text-transform:uppercase; font-size:.8rem; letter-spacing:.12em }
+.mg-panel h2 { margin:0 0 8px }
+.mg-panel p[role] { min-height:3em; line-height:1.5; font-size:1rem; margin:12px 0 }
+.mg-panel button { width:100%; padding:8px; background:var(--lime) }
+.mg-panel button:disabled { background:var(--line); color:var(--muted) }
+.mg-panel .mg-reset { background:none; color:var(--muted); font-weight:400 }
+.mg-reward a { display:flex; align-items:center; gap:8px; color:var(--lime); margin-bottom:12px }
+.mg-reward img { width:40px; height:40px; object-fit:contain }
+miriam-game small { grid-column:1/-1; color:var(--muted) }
+.detail:has(miriam-game) > figure { align-self:start }
+@media (max-width:1000px) {
+  miriam-game { grid-template-columns:minmax(0,1fr) }
+  .mg-board { width:min(100%,380px); justify-self:center; padding:min(8.2%,31px) }
+  .mg-panel { text-align:center }
+  .mg-reward a { justify-content:center }
+  .mg-panel p[role] { min-height:0 }
+}
+@media (prefers-reduced-motion:reduce) {
+  .mg-board button { transition:none }
+}

@@ -49,6 +49,18 @@ const gameRelics = [
   },
   {
     "sources": [
+      "Boss battle"
+    ],
+    "id": "dim",
+    "name": "Blur",
+    "rarity": "Legendary",
+    "effect": "After you play a Paint Card, apply 0.5 Paint to the orthogonal border of its painted area. Half Paint does not affect ownership or score; two applications fully paint the Cell. Enemy paint removes it.",
+    "upgrade": "Whenever Blur fully captures a cell, gain 2 Gold.",
+    "art": "assets/relics/dim.png",
+    "shopPrice": null
+  },
+  {
+    "sources": [
       "Treasure"
     ],
     "id": "burnt_letter",
@@ -60,11 +72,119 @@ const gameRelics = [
     "shopPrice": null
   },
   {
+    "shopPrice": 120,
+    "sources": [
+      "Shop"
+    ],
+    "id": "card_pack_booster_temp",
+    "name": "Card Pack Booster",
+    "rarity": "Rare",
+    "effect": "Choose a card to add to your deck 5 times. Offers, in order: Common, Advanced, Rare, Rare, Legendary.",
+    "upgrade": "Choose a card to add to your deck 5 times. Offers, in order: Advanced, Rare, Legendary, Legendary, Legendary.",
+    "art": "assets/relics/card_pack_booster.png"
+  },
+  {
+    "id": "celia_headband",
+    "name": "Celia's Headband of Resolve",
+    "art": "assets/relics/celia_headband_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "Your Gold is capped at 500 Gold. Paint a random enemy cell for each 10 Gold gained over the cap.",
+    "upgrade": "Your Gold is capped at 500 Gold. Paint a random enemy cell for each 7 Gold gained over the cap."
+  },
+  {
+    "id": "celia_lucky_pouch",
+    "name": "Celia's Lucky Pouch",
+    "art": "assets/relics/celia_lucky_pouch_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "While you have at least 500 Gold more than your starting Gold, cards cost 20% less.",
+    "upgrade": "While you have at least 450 Gold more than your starting Gold, cards cost 25% less."
+  },
+  {
+    "id": "celia_mud_orb",
+    "name": "Celia's Mud Orb",
+    "art": "assets/relics/celia_mud_orb_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "Gain 50 Gold at battle start, but the enemy takes the first turn.",
+    "upgrade": "Gain 80 Gold at battle start, but the enemy takes the first turn."
+  },
+  {
+    "id": "celia_pebble",
+    "name": "Celia's Pebble",
+    "art": "assets/relics/celia_pebble_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "After you play a Paint Card that paints a cross-shaped area, the next card costs 10 Gold less.",
+    "upgrade": "After you play a Paint Card that paints a cross-shaped area, the next card costs 15 Gold less."
+  },
+  {
+    "id": "celia_sandbag",
+    "name": "Celia's Sandbag",
+    "art": "assets/relics/celia_sandbag_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "Gain 250 Gold. You cannot upgrade cards for the rest of this run.",
+    "upgrade": "Gain 400 Gold in total. You cannot upgrade cards for the rest of this run."
+  },
+  {
+    "id": "celia_shard",
+    "name": "Celia's Shard",
+    "art": "assets/relics/celia_shard_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "Gain a random World 2 Mythic relic effect and 50 Gold.",
+    "upgrade": "Gain a random World 2 Mythic relic effect and 125 Gold in total."
+  },
+  {
+    "id": "celia_small_gem",
+    "name": "Celia's Small Gem",
+    "art": "assets/relics/celia_small_gem_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "Choose any Crystal effect from this relic\u2019s details. You can change it at any time.",
+    "upgrade": "Choose two different Crystal effects from this relic\u2019s details. Both apply at once."
+  },
+  {
+    "id": "celia_trumpet",
+    "name": "Celia's Trumpet",
+    "art": "assets/relics/celia_trumpet_v2.png",
+    "rarity": "Mythic",
+    "sources": [
+      "Stage start"
+    ],
+    "shopPrice": null,
+    "effect": "At battle start, mark 8 random cells with notes. Claim all marked cells to gain 40 Gold and place one more note in future battles. Each success also increases future rewards by 5 Gold.",
+    "upgrade": "At battle start, mark 8 random cells with notes. Claim all marked cells to gain 55 Gold and place one more note in future battles. Each success also increases future rewards by 5 Gold."
+  },
+  {
     "id": "changing_cells_temp",
     "name": "Changing Cells",
     "effect": "Whenever you play a random-paint card, reduce the cost of a random card in your hand by 5 Gold.",
     "upgrade": "Whenever you play a random-paint card, reduce the cost of a random card in your hand by 8 Gold.",
-    "art": "assets/relics/changing_cells_temp.png",
+    "art": "assets/relics/changing_cells.png",
     "rarity": "Common",
     "sources": [
       "Treasure"
@@ -138,8 +258,8 @@ const gameRelics = [
     "id": "creepy_star",
     "name": "Creepy Star",
     "rarity": "Legendary",
-    "effect": "Gain 75 additional Gold when you win by eliminating every enemy-owned cell.",
-    "upgrade": "Gain 125 Gold when winning by eliminating every enemy cell.",
+    "effect": "On victory, gain 75 additional Gold if you eliminated every enemy cell or own every cell except Fixed enemy cells.",
+    "upgrade": "On victory, gain 125 additional Gold if you eliminated every enemy cell or own every cell except Fixed enemy cells.",
     "art": "assets/relics/creepy_star.png",
     "shopPrice": null
   },
@@ -153,18 +273,6 @@ const gameRelics = [
     "effect": "Your consumable capacity is fixed at 1. At the start of each battle, if the slot is empty, gain a random consumable.",
     "upgrade": "Your consumable capacity is fixed at 1. At the start of each battle, if the slot is empty, gain a random consumable. When you use a consumable, it has a 25% chance to activate once more.",
     "art": "assets/relics/diet_pills_temp.png",
-    "shopPrice": null
-  },
-  {
-    "sources": [
-      "Boss battle"
-    ],
-    "id": "dim",
-    "name": "Dim",
-    "rarity": "Legendary",
-    "effect": "After you play a Paint Card, apply 0.5 Paint to the orthogonal border of its painted area. Half Paint does not affect ownership or score; two applications fully paint the Cell. Enemy paint removes it.",
-    "upgrade": "Whenever Dim fully captures a cell, gain 2 Gold.",
-    "art": "assets/relics/dim.png",
     "shopPrice": null
   },
   {
@@ -212,8 +320,20 @@ const gameRelics = [
     "rarity": "Rare",
     "effect": "Whenever one of your cells is neutralized, neutralize 1 random enemy cell.",
     "upgrade": "Whenever one of your cells is neutralized, neutralize 2 random enemy cells.",
-    "art": "assets/relics/elegant_fork_temp.png",
+    "art": "assets/relics/elegant_fork.png",
     "shopPrice": null
+  },
+  {
+    "shopPrice": null,
+    "sources": [
+      "Elite battle"
+    ],
+    "id": "elephant_trunk_temp",
+    "name": "Elephant Trunk",
+    "rarity": "Advanced",
+    "effect": "Whenever you play a card costing at least 40 Gold, draw 1 card.",
+    "upgrade": "Whenever you play a card costing at least 35 Gold, draw 1 card.",
+    "art": "assets/relics/elephant_trunk_temp.png"
   },
   {
     "sources": [
@@ -236,8 +356,20 @@ const gameRelics = [
     "rarity": "Special",
     "effect": "Win a battle within 3 turns to gain 20 additional Gold.",
     "upgrade": "Win a battle within 3 turns to gain 30 additional Gold.",
-    "art": "assets/relics/eucalyptus_temp.png",
+    "art": "assets/relics/eucalyptus.png",
     "shopPrice": null
+  },
+  {
+    "shopPrice": 150,
+    "sources": [
+      "Shop"
+    ],
+    "id": "exclusive_card_pack_booster_temp",
+    "name": "Exclusive Card Pack Booster",
+    "rarity": "Legendary",
+    "effect": "Choose a character-exclusive card to add to your deck 5 times. Offers, in order: Common, Advanced, Rare, Rare, Legendary.",
+    "upgrade": "Choose a character-exclusive card to add to your deck 5 times. Offers, in order: Advanced, Rare, Legendary, Legendary, Legendary.",
+    "art": "assets/relics/exclusive_card_pack_booster.png"
   },
   {
     "sources": [
@@ -270,8 +402,8 @@ const gameRelics = [
     "id": "glass_shield_temp",
     "name": "Glass Shield",
     "rarity": "Common",
-    "effect": "During your turn, your cells have +1 Defense.",
-    "upgrade": "During your turn, your cells have +2 Defense.",
+    "effect": "During your turn, your cells have +1 Defense. This temporary Defense does not interact with other relics.",
+    "upgrade": "During your turn, your cells have +2 Defense. This temporary Defense does not interact with other relics.",
     "art": "assets/relics/glass_shield_temp.png",
     "shopPrice": 80
   },
@@ -346,7 +478,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "After every 4 battle wins, gain a random relic.",
     "upgrade": "After every 3 battle wins, gain a random relic.",
-    "art": "assets/relics/hachipo_anvil_temp.png",
+    "art": "assets/relics/hachipo_anvil.png",
     "shopPrice": null
   },
   {
@@ -358,7 +490,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Upon acquisition, gain 4 random crystal relics.",
     "upgrade": "Upon acquisition, gain 5 random crystal relics.",
-    "art": "assets/relics/hachipo_crystal_temp.png",
+    "art": "assets/relics/hachipo_crystal.png",
     "shopPrice": null
   },
   {
@@ -370,7 +502,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the start of your turn, add a Smelt to your hand.",
     "upgrade": "At the start of your turn, add an upgraded Smelt to your hand.",
-    "art": "assets/relics/hachipo_furnace_temp.png",
+    "art": "assets/relics/hachipo_furnace.png",
     "shopPrice": null
   },
   {
@@ -382,7 +514,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "When you win a battle, gain 3 Gold per remaining neutral cell and 1 Gold per remaining enemy cell.",
     "upgrade": "When you win a battle, gain 5 Gold per remaining neutral cell and 2 Gold per remaining enemy cell.",
-    "art": "assets/relics/hachipo_gathering_net_temp.png",
+    "art": "assets/relics/hachipo_gathering_net.png",
     "shopPrice": null
   },
   {
@@ -394,7 +526,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the end of your turn, give +2 Defense to up to 3 random cells you own.",
     "upgrade": "At the end of your turn, give +3 Defense to up to 6 random cells you own.",
-    "art": "assets/relics/hachipo_hammer_temp.png",
+    "art": "assets/relics/hachipo_hammer.png",
     "shopPrice": null
   },
   {
@@ -406,7 +538,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the end of your turn, remove a random cell you do not own. Gain 5 Gold if a cell is removed.",
     "upgrade": "At the end of your turn, remove a random cell you do not own. Gain 7 Gold if a cell is removed.",
-    "art": "assets/relics/hachipo_pickaxe_temp.png",
+    "art": "assets/relics/hachipo_pickaxe.png",
     "shopPrice": null
   },
   {
@@ -418,7 +550,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the end of your turn, you may discard up to 2 cards of your choice from your hand. Draw the same number of cards.",
     "upgrade": "At the end of your turn, you may discard up to 3 cards of your choice from your hand. Draw the same number of cards.",
-    "art": "assets/relics/hachipo_rope_temp.png",
+    "art": "assets/relics/hachipo_rope.png",
     "shopPrice": null
   },
   {
@@ -430,7 +562,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Your cells cannot gain Defense. Whenever one would gain Defense, paint that many random cells instead.",
     "upgrade": "Your cells cannot gain Defense. Whenever one would gain Defense, paint that many random cells plus 1 instead.",
-    "art": "assets/relics/hachipo_tongs_temp.png",
+    "art": "assets/relics/hachipo_tongs.png",
     "shopPrice": null
   },
   {
@@ -442,7 +574,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Removing a card at a shop costs 25 less Gold.",
     "upgrade": "Removing a card at a shop costs 50 less Gold.",
-    "art": "assets/relics/hachipo_whetstone_temp.png",
+    "art": "assets/relics/hachipo_whetstone.png",
     "shopPrice": null
   },
   {
@@ -453,7 +585,7 @@ const gameRelics = [
     "name": "Haughty Fan",
     "rarity": "Exclusive",
     "effect": "You cannot gain Gold from empty cells. After winning a battle, gain 4% of your current Gold. After defeating a boss, also gain 100 Gold per current level.",
-    "upgrade": "After victory, gain 6% of your current Gold, plus 100 Gold per World after a boss. Base battle victory Gold is increased by 75%; this does not affect this relic's bonuses or boss bonuses.",
+    "upgrade": "Base battle victory Gold is increased by 75%; this does not affect this relic's bonuses or boss bonuses.",
     "art": "assets/relics/bell_collar.png",
     "shopPrice": null
   },
@@ -540,7 +672,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the start of battle, draw 1 character-exclusive card from your draw pile.",
     "upgrade": "At the start of battle, draw 2 character-exclusive cards from your draw pile.",
-    "art": "assets/relics/miriam_bracelet_temp.png",
+    "art": "assets/relics/miriam_bracelet.png",
     "shopPrice": null
   },
   {
@@ -552,7 +684,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the start of battle, gain 20 Gold.",
     "upgrade": "At the start of battle, gain 25 Gold.",
-    "art": "assets/relics/miriam_handbag_temp.png",
+    "art": "assets/relics/miriam_handbag.png",
     "shopPrice": null
   },
   {
@@ -562,9 +694,9 @@ const gameRelics = [
     "id": "miriam_hat_temp",
     "name": "Miriam's Hat",
     "rarity": "Mythic",
-    "effect": "The first cells you paint each battle gain +2 Defense.",
-    "upgrade": "The first cells you paint each battle gain +3 Defense.",
-    "art": "assets/relics/miriam_hat_temp.png",
+    "effect": "The first cells you paint each battle gain +3 Defense.",
+    "upgrade": "The first cells you paint each battle gain +4 Defense.",
+    "art": "assets/relics/miriam_hat.png",
     "shopPrice": null
   },
   {
@@ -576,7 +708,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Cells painted by your first 1 Paint Card each turn become Fixed until your next turn starts.",
     "upgrade": "Cells painted by your first 1 Paint Card each turn gain +1 Defense and become Fixed until your next turn starts.",
-    "art": "assets/relics/miriam_heels_temp.png",
+    "art": "assets/relics/miriam_heels.png",
     "shopPrice": null
   },
   {
@@ -588,7 +720,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Gain 200 Gold. Shop purchases cost 50% more.",
     "upgrade": "Gain 300 Gold. Shop purchases cost 50% more.",
-    "art": "assets/relics/miriam_magnifier_temp.png",
+    "art": "assets/relics/miriam_magnifier.png",
     "shopPrice": null
   },
   {
@@ -600,7 +732,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the start of your turn, add a Fleeting Purification with Exhaust to your hand.",
     "upgrade": "At the start of your turn, add a Fleeting Purification with Exhaust to your hand. It costs 10 Gold less.",
-    "art": "assets/relics/miriam_mirror_temp.png",
+    "art": "assets/relics/miriam_mirror.png",
     "shopPrice": null
   },
   {
@@ -612,7 +744,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Legendary Cards appear 50% more often.",
     "upgrade": "Legendary Cards appear 100% more often.",
-    "art": "assets/relics/miriam_prayer_temp.png",
+    "art": "assets/relics/miriam_prayer.png",
     "shopPrice": null
   },
   {
@@ -624,7 +756,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Draw 3 additional cards at the start of battle. Skip your normal draws at the start of turns 2 and 3.",
     "upgrade": "Draw 4 additional cards at the start of battle. Skip your normal draws at the start of turns 2 and 3.",
-    "art": "assets/relics/miriam_ring_temp.png",
+    "art": "assets/relics/miriam_ring.png",
     "shopPrice": null
   },
   {
@@ -636,7 +768,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the end of your turn, remove up to 3 random cells.",
     "upgrade": "At the end of your turn, remove up to 4 random cells.",
-    "art": "assets/relics/miriam_silence_temp.png",
+    "art": "assets/relics/miriam_silence.png",
     "shopPrice": null
   },
   {
@@ -860,7 +992,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Upon acquisition, add 1 random Legendary exclusive card for your character to your deck.",
     "upgrade": "Upon acquisition, add 2 random Legendary exclusive cards for your character to your deck.",
-    "art": "assets/relics/ted_beret_temp.png",
+    "art": "assets/relics/ted_beret.png",
     "shopPrice": null
   },
   {
@@ -872,7 +1004,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Once per turn, after playing your last Paint Card, add 1 random temporary Paint Card to your hand.",
     "upgrade": "Once per turn, after playing your last Paint Card, add 2 random temporary Paint Cards to your hand.",
-    "art": "assets/relics/ted_brush_temp.png",
+    "art": "assets/relics/ted_brush.png",
     "shopPrice": null
   },
   {
@@ -882,9 +1014,9 @@ const gameRelics = [
     "id": "ted_gloves_temp",
     "name": "Ted's Gloves",
     "rarity": "Mythic",
-    "effect": "Whenever one of your cells would gain Defense, it has a 10% chance to gain Spread instead.",
-    "upgrade": "Whenever one of your cells would gain Defense, it has a 20% chance to gain Spread instead.",
-    "art": "assets/relics/ted_gloves_temp.png",
+    "effect": "Whenever one of your cells would gain Defense, it has a 7% chance to gain Spread instead.",
+    "upgrade": "Whenever one of your cells would gain Defense, it has a 15% chance to gain Spread instead.",
+    "art": "assets/relics/ted_gloves.png",
     "shopPrice": null
   },
   {
@@ -896,7 +1028,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Upon acquisition, add 1 random Rare exclusive card for your character to your deck.",
     "upgrade": "Upon acquisition, add 2 random Rare exclusive cards for your character to your deck.",
-    "art": "assets/relics/ted_headband_temp.png",
+    "art": "assets/relics/ted_headband.png",
     "shopPrice": null
   },
   {
@@ -908,7 +1040,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Card offers are 2 times as likely to be replaced by a character-exclusive card.",
     "upgrade": null,
-    "art": "assets/relics/ted_iron_temp.png",
+    "art": "assets/relics/ted_iron.png",
     "shopPrice": null
   },
   {
@@ -920,7 +1052,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Upon acquisition, choose up to 2 cards in your deck to transform into random Common through Legendary cards available to your character.",
     "upgrade": "Upon acquisition, choose up to 5 cards in your deck to transform into random Common through Legendary cards available to your character.",
-    "art": "assets/relics/ted_leaf_temp.png",
+    "art": "assets/relics/ted_leaf.png",
     "shopPrice": null
   },
   {
@@ -932,7 +1064,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Whenever you play a card at 0 Gold, give +1 Defense to 1 random cell you own.",
     "upgrade": "Whenever you play a card at 0 Gold, give +1 Defense to 2 random cells you own.",
-    "art": "assets/relics/ted_milk_temp.png",
+    "art": "assets/relics/ted_milk.png",
     "shopPrice": null
   },
   {
@@ -944,7 +1076,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "The third card you play each turn costs 10 Gold less.",
     "upgrade": "The third card you play each turn costs 20 Gold less.",
-    "art": "assets/relics/ted_red_chestnut_temp.png",
+    "art": "assets/relics/ted_red_chestnut.png",
     "shopPrice": null
   },
   {
@@ -956,7 +1088,7 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "At the start of battle, upgrade 3 random cards in your deck for this battle.",
     "upgrade": "At the start of battle, upgrade 5 random cards in your deck for this battle.",
-    "art": "assets/relics/ted_suitcase_temp.png",
+    "art": "assets/relics/ted_suitcase.png",
     "shopPrice": null
   },
   {
@@ -968,15 +1100,44 @@ const gameRelics = [
     "rarity": "Mythic",
     "effect": "Whenever you play an Option Card, gain 2 Gold.",
     "upgrade": "Whenever you play an Option Card, gain 4 Gold.",
-    "art": "assets/relics/ted_writing_pen_temp.png",
+    "art": "assets/relics/ted_writing_pen.png",
     "shopPrice": null
+  },
+  {
+    "shopPrice": 50,
+    "sources": [
+      "Shop",
+      "Event",
+      "Event",
+      "Event",
+      "Event",
+      "Event"
+    ],
+    "id": "trash_can",
+    "name": "Trash Can",
+    "rarity": "Common",
+    "effect": "Whenever you discard a consumable, gain 15 Gold.",
+    "upgrade": "Whenever you discard a consumable, gain 20 Gold.",
+    "art": "assets/relics/trash_can.png"
+  },
+  {
+    "shopPrice": 85,
+    "sources": [
+      "Shop"
+    ],
+    "id": "upgrade_shop_temp",
+    "name": "Upgraded Stock",
+    "rarity": "Rare",
+    "effect": "Shops sell 1 relic already upgraded.",
+    "upgrade": "Shops sell 2 relics already upgraded.",
+    "art": "assets/relics/upgrade_shop.png"
   },
   {
     "id": "veteran_armor_temp",
     "name": "Veteran\u2019s Armor",
     "effect": "Once per battle, gain 45 Gold after gaining a total of 80 Defense.",
     "upgrade": "Once per battle, gain 65 Gold after gaining a total of 80 Defense.",
-    "art": "assets/relics/veteran_armor_temp.png",
+    "art": "assets/relics/veteran_armor.png",
     "rarity": "Rare",
     "sources": [
       "Elite battle"
@@ -1017,7 +1178,7 @@ const gameRelics = [
     "rarity": "Common",
     "effect": "Cards upgraded during battle cost 5 Gold less for that battle.",
     "upgrade": "Cards upgraded during battle cost 10 Gold less for that battle.",
-    "art": "assets/relics/wristband_temp.png",
+    "art": "assets/relics/wristband.png",
     "shopPrice": 50
   },
   {

@@ -2,7 +2,7 @@ const enemyListNames = { citrina: 'Citrina', flaurachester: 'Flaura Chester' };
 const enemies = Object.entries(enemyDetails).map(([id, info]) => ({
   id, name: enemyListNames[id] || info.name
 }));
-const animatedEnemies = new Set(['chester', 'blobber', 'ted', 'flaura', 'snek', 'mossy', 'mayple']);
+const animatedEnemies = new Set(['hopper', 'vanditfly', 'sepirot', 'moley', 'megaflaura', 'papastar', 'stoner', 'chester', 'blobber', 'ted', 'flaura', 'snek', 'mossy', 'mayple']);
 function enemyPortrait(enemy, detailView = false) {
   if (detailView && animatedEnemies.has(enemy.id)) {
     return `<div class="portrait"><picture>
@@ -12,10 +12,7 @@ function enemyPortrait(enemy, detailView = false) {
   }
   return `<div class="portrait"><img src="assets/enemies/${enemy.id}.png" alt="${enemy.name}" loading="lazy"></div>`;
 }
-const enemyTypes = {
-  megaflaura: 'Elite', papastar: 'Elite', grandmastar: 'Elite', moley: 'Elite',
-  hyperflaura: 'Boss', megachester: 'Boss', megawendy: 'Boss', ribbit: 'Boss'
-};
+const enemyTypes = Object.fromEntries(Object.entries(enemyDetails).map(([id, info]) => [id, info.type || 'Normal']));
 
 function enemyResults() {
   const {world, type, sort} = catalogFilters.enemies;
@@ -38,7 +35,9 @@ function enemyResults() {
 
 function enemyPatterns(id, patterns) {
   return patterns.map((caption, index) => {
-    if (id === 'shapira') return `<p>${caption}</p>`;
+    const example = patternExamples[id]?.[index];
+    if (example) return `<figure class="pattern-example">${renderPatternExample(example)}
+      <figcaption>${caption}</figcaption></figure>`;
     const path = `assets/enemies/patterns/${id}-${index + 1}`;
     return `<figure class="pattern-example"><picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="${path}.png">

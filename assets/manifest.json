@@ -4,172 +4,68 @@
     "asset": "assets/brand/banner.png"
   },
   {
-    "source": "Art\\Art\\Players\\Colby\\jerry.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Colby\\jerry.png",
     "asset": "assets/characters/colby.png"
   },
   {
-    "source": "Art\\Art\\Players\\Ryan\\ryan.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Ryan\\ryan.png",
     "asset": "assets/characters/ryan.png"
   },
   {
-    "source": "Art\\Art\\Players\\Greenzy\\greenzy.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Greenzy\\greenzy.png",
     "asset": "assets/characters/greenzy.png"
   },
   {
-    "source": "Art\\Art\\UI\\CharacterSelect\\Portraits\\ivan_normal.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CharacterSelect\\Portraits\\ivan_normal.png",
     "asset": "assets/characters/ivan.png"
   },
   {
-    "source": "Art\\Art\\Players\\Juliana\\kitty.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Juliana\\kitty.png",
     "asset": "assets/characters/juliana.png"
   },
   {
-    "source": "Art\\Art\\Players\\Potty\\potty.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Potty\\potty.png",
     "asset": "assets/characters/potty.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\trust_me_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\trust_me_temp.png",
     "asset": "assets/cards/trust_me_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\warm_up_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\warm_up_temp.png",
     "asset": "assets/cards/warm_up_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\lucky_splash.png",
-    "asset": "assets/cards/lucky_splash.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\leaf.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\leaf.png",
     "asset": "assets/relics/leaf.png"
   },
   {
-    "source": "Art\\Art\\Relics\\clover.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\clover.png",
     "asset": "assets/relics/clover.png"
   },
   {
-    "source": "Art\\Art\\Relics\\red_shoes.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\red_shoes.png",
     "asset": "assets/relics/red_shoes.png"
   },
   {
-    "source": "Art\\Art\\Relics\\mystery_box.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\mystery_box.png",
     "asset": "assets/relics/mystery_box.png"
   },
   {
-    "source": "Art\\Art\\Relics\\hippostamach.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\hippostamach.png",
     "asset": "assets/relics/hippostamach.png"
   },
   {
-    "source": "Art\\Art\\Battle\\level1_background.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Battle\\level1_background.png",
     "asset": "assets/world/forest-1.png"
   },
   {
-    "source": "Art\\Art\\Battle\\level2_background.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Battle\\level2_background.png",
     "asset": "assets/world/forest-2.png"
   },
   {
-    "source": "Art\\Art\\Enemies\\Amethy\\amethy.png",
-    "asset": "assets/enemies/amethy.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Blobber\\blobber_portrait.png",
-    "asset": "assets/enemies/blobber.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Citrina\\citrina.png",
-    "asset": "assets/enemies/citrina.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Flaura\\flaura.png",
-    "asset": "assets/enemies/flaura.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Gemi\\gemi.png",
-    "asset": "assets/enemies/gemi.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Glider\\glider_temp.png",
-    "asset": "assets/enemies/glider.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Grandmastar\\grandmastar.png",
-    "asset": "assets/enemies/grandmastar.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\HyperFlaura\\hyper_flaura.png",
-    "asset": "assets/enemies/hyperflaura.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Jemerald\\jemerald.png",
-    "asset": "assets/enemies/jemerald.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Mayple\\mayple_portrait.png",
-    "asset": "assets/enemies/mayple.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\MegaChester\\mega_chester.png",
-    "asset": "assets/enemies/megachester.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\MegaFlaura\\mega_flaura.png",
-    "asset": "assets/enemies/megaflaura.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\MegaWendy\\mega_wendy.png",
-    "asset": "assets/enemies/megawendy.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Moley\\moley_portrait_temp.png",
-    "asset": "assets/enemies/moley.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Mossy\\mossy.png",
-    "asset": "assets/enemies/mossy.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Mushy\\mushy.png",
-    "asset": "assets/enemies/mushy.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\PapaStar\\papa_star.png",
-    "asset": "assets/enemies/papastar.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Ribbit\\ribbit_temp.png",
-    "asset": "assets/enemies/ribbit.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Ruby\\ruby.png",
-    "asset": "assets/enemies/ruby.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Shapira\\shapira.png",
-    "asset": "assets/enemies/shapira.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Snek\\snek_portrait.png",
-    "asset": "assets/enemies/snek.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Stoner\\stoner.png",
-    "asset": "assets/enemies/stoner.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Ted\\ted_portrait.png",
-    "asset": "assets/enemies/ted.png"
-  },
-  {
-    "source": "Art\\Art\\Enemies\\Wendy\\wendy.png",
-    "asset": "assets/enemies/wendy.png"
-  },
-  {
-    "source": "Art\\Art\\Players\\Greenzy\\Frames\\greenzy_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Greenzy\\Frames\\greenzy_f1.png",
     "asset": "assets/characters/greenzy-f1.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\ryan_shield.png",
-    "asset": "assets/relics/ryan_shield.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\cheesy.png",
@@ -180,135 +76,127 @@
     "asset": "assets/relics/dumbbell.png"
   },
   {
-    "source": "Art\\Art\\Relics\\bell_collar.png",
-    "asset": "assets/relics/bell_collar.png"
-  },
-  {
     "source": "User-provided character selection screenshot",
     "asset": "assets/screenshots/character-select.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_ring_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_ring_temp.png",
     "asset": "assets/relics/miriam_ring_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_handbag_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_handbag_temp.png",
     "asset": "assets/relics/miriam_handbag_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_hat_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_hat_temp.png",
     "asset": "assets/relics/miriam_hat_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_magnifier_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_magnifier_temp.png",
     "asset": "assets/relics/miriam_magnifier_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_heels_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_heels_temp.png",
     "asset": "assets/relics/miriam_heels_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_bracelet_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_bracelet_temp.png",
     "asset": "assets/relics/miriam_bracelet_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_prayer_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_prayer_temp.png",
     "asset": "assets/relics/miriam_prayer_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_silence_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_silence_temp.png",
     "asset": "assets/relics/miriam_silence_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Miriam\\miriam_mirror_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_mirror_temp.png",
     "asset": "assets/relics/miriam_mirror_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_tongs_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_tongs_temp.png",
     "asset": "assets/relics/hachipo_tongs_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_rope_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_rope_temp.png",
     "asset": "assets/relics/hachipo_rope_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_whetstone_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_whetstone_temp.png",
     "asset": "assets/relics/hachipo_whetstone_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_crystal_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_crystal_temp.png",
     "asset": "assets/relics/hachipo_crystal_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_pickaxe_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_pickaxe_temp.png",
     "asset": "assets/relics/hachipo_pickaxe_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_anvil_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_anvil_temp.png",
     "asset": "assets/relics/hachipo_anvil_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_hammer_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_hammer_temp.png",
     "asset": "assets/relics/hachipo_hammer_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_furnace_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_furnace_temp.png",
     "asset": "assets/relics/hachipo_furnace_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Hachipo\\hachipo_gathering_net_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_gathering_net_temp.png",
     "asset": "assets/relics/hachipo_gathering_net_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_brush_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_brush_temp.png",
     "asset": "assets/relics/ted_brush_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_beret_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_beret_temp.png",
     "asset": "assets/relics/ted_beret_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_writing_pen_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_writing_pen_temp.png",
     "asset": "assets/relics/ted_writing_pen_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_suitcase_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_suitcase_temp.png",
     "asset": "assets/relics/ted_suitcase_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_gloves_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_gloves_temp.png",
     "asset": "assets/relics/ted_gloves_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_milk_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_milk_temp.png",
     "asset": "assets/relics/ted_milk_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_red_chestnut_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_red_chestnut_temp.png",
     "asset": "assets/relics/ted_red_chestnut_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_headband_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_headband_temp.png",
     "asset": "assets/relics/ted_headband_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_leaf_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_leaf_temp.png",
     "asset": "assets/relics/ted_leaf_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\Ted\\ted_iron_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_iron_temp.png",
     "asset": "assets/relics/ted_iron_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\baby_koala_temp.png",
-    "asset": "assets/relics/baby_koala_temp.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\eucalyptus_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\eucalyptus_temp.png",
     "asset": "assets/relics/eucalyptus_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\elegant_fork_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\elegant_fork_temp.png",
     "asset": "assets/relics/elegant_fork_temp.png"
   },
   {
@@ -336,28 +224,20 @@
     "asset": "assets/relics/orange.png"
   },
   {
-    "source": "Art\\Art\\Relics\\cleaning_mop_temp.png",
-    "asset": "assets/relics/cleaning_mop_temp.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\wristband_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\wristband_temp.png",
     "asset": "assets/relics/wristband_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\glass_shield_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\glass_shield_temp.png",
     "asset": "assets/relics/glass_shield_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\discount_voucher_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\discount_voucher_temp.png",
     "asset": "assets/relics/discount_voucher_temp.png"
   },
   {
-    "source": "Art\\Art\\Relics\\diet_pills_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\diet_pills_temp.png",
     "asset": "assets/relics/diet_pills_temp.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\coffee_machine_temp.png",
-    "asset": "assets/relics/coffee_machine_temp.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\cooking_pot.png",
@@ -376,19 +256,15 @@
     "asset": "assets/relics/gym_ball.png"
   },
   {
-    "source": "Art\\Art\\Relics\\wooden_shield.png",
-    "asset": "assets/relics/wooden_shield.png"
-  },
-  {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\additional_draw.png",
     "asset": "assets/relics/additional_draw.png"
   },
   {
-    "source": "Art\\Art\\Relics\\additional_draw_2.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\stacked_deck.png",
     "asset": "assets/relics/additional_draw_2.png"
   },
   {
-    "source": "Art\\Art\\Relics\\additional_draw_3.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\royal_flush.png",
     "asset": "assets/relics/additional_draw_3.png"
   },
   {
@@ -396,7 +272,7 @@
     "asset": "assets/relics/piggy_bank.png"
   },
   {
-    "source": "Art\\Art\\Relics\\mystery_boxes.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\mystery_boxes.png",
     "asset": "assets/relics/mystery_boxes.png"
   },
   {
@@ -404,20 +280,8 @@
     "asset": "assets/relics/star.png"
   },
   {
-    "source": "Art\\Art\\Relics\\star_weird.png",
-    "asset": "assets/relics/star_weird.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\creepy_star.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\creepy_star.png",
     "asset": "assets/relics/creepy_star.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\chester_chestnut.png",
-    "asset": "assets/relics/chester_chestnut.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\zero_dividend.png",
-    "asset": "assets/relics/zero_dividend.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\reset_button.png",
@@ -428,15 +292,11 @@
     "asset": "assets/relics/mini_snek.png"
   },
   {
-    "source": "Art\\Art\\Relics\\dim.png",
-    "asset": "assets/relics/dim.png"
-  },
-  {
-    "source": "Art\\Art\\Relics\\proliferation_plate.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\proliferation_plate.png",
     "asset": "assets/relics/proliferation_plate.png"
   },
   {
-    "source": "Art\\Art\\Relics\\green_shoes.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\green_shoes.png",
     "asset": "assets/relics/green_shoes.png"
   },
   {
@@ -448,7 +308,7 @@
     "asset": "assets/relics/burnt_letter.png"
   },
   {
-    "source": "Art\\Art\\Relics\\flaura_core.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\flaura_core.png",
     "asset": "assets/relics/flaura_core.png"
   },
   {
@@ -456,39 +316,27 @@
     "asset": "assets/cards/square_splash.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\bulwark_splash.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\bulwark_splash.png",
     "asset": "assets/cards/bulwark_splash.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\grand_splash.png",
-    "asset": "assets/cards/grand_splash.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\cardinal_burst.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\cardinal_burst.png",
     "asset": "assets/cards/cardinal_burst.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\brush_relay.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\brush_relay.png",
     "asset": "assets/cards/brush_relay.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\paint_scatter.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\paint_scatter.png",
     "asset": "assets/cards/paint_scatter.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\neutral_bloom.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\neutral_bloom.png",
     "asset": "assets/cards/neutral_bloom.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\double_cross.png",
-    "asset": "assets/cards/double_cross.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\dot.png",
-    "asset": "assets/cards/dot.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\mirror_cross.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\mirror_cross.png",
     "asset": "assets/cards/mirror_cross.png"
   },
   {
@@ -496,79 +344,55 @@
     "asset": "assets/cards/hollow_diamond.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\delayed_splash.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\delayed_splash.png",
     "asset": "assets/cards/delayed_splash.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\second_coat.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\second_coat.png",
     "asset": "assets/cards/second_coat.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\axis_shift.png",
-    "asset": "assets/cards/axis_shift.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\lilac_crossfire.png",
-    "asset": "assets/cards/lilac_crossfire.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\tidal_seed.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\tidal_seed.png",
     "asset": "assets/cards/tidal_seed.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\x_cross.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\x_cross.png",
     "asset": "assets/cards/x_cross.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\shielding_stroke.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\shielding_stroke.png",
     "asset": "assets/cards/shielding_stroke.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\fortify.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fortify.png",
     "asset": "assets/cards/fortify.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\reinforce.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\reinforce.png",
     "asset": "assets/cards/reinforce.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\quick_refill.png",
-    "asset": "assets/cards/quick_refill.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\deep_draw.png",
-    "asset": "assets/cards/deep_draw.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\mirror.png",
-    "asset": "assets/cards/mirror.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\coupon.png",
     "asset": "assets/cards/coupon.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\stoner_soul.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stoner_soul.png",
     "asset": "assets/cards/stoner_soul.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\stone_fragment.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stone_fragment.png",
     "asset": "assets/cards/stone_fragment.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\guilt.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\guilt.png",
     "asset": "assets/cards/guilt.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\loose_change.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\loose_change.png",
     "asset": "assets/cards/loose_change.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\bite.png",
-    "asset": "assets/cards/bite.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\ingestion.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\ingestion.png",
     "asset": "assets/cards/ingestion.png"
   },
   {
@@ -576,83 +400,75 @@
     "asset": "assets/cards/cats_paw.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\cats_eye.png",
-    "asset": "assets/cards/cats_eye.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\purification.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\purification.png",
     "asset": "assets/cards/purification.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\dead_flaura.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\dead_flaura.png",
     "asset": "assets/cards/dead_flaura.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\fix_it.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fix_it.png",
     "asset": "assets/cards/fix_it.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\mass_purification.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\mass_purification.png",
     "asset": "assets/cards/mass_purification.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\purifying_paint.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\purifying_paint.png",
     "asset": "assets/cards/purifying_paint.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\coffee.png",
-    "asset": "assets/cards/coffee.png"
-  },
-  {
-    "source": "Art\\Art\\Cards\\Artwork\\frame_splash.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\frame_splash.png",
     "asset": "assets/cards/frame_splash.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\kettlebell.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\kettlebell.png",
     "asset": "assets/cards/kettlebell.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\call_of_zero.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\call_of_zero.png",
     "asset": "assets/cards/call_of_zero.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\diamond_coat.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\diamond_coat.png",
     "asset": "assets/cards/diamond_coat.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\scatter_forever.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\scatter_forever.png",
     "asset": "assets/cards/scatter_forever.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\consume.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\consume.png",
     "asset": "assets/cards/consume.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\savor_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\savor_temp.png",
     "asset": "assets/cards/savor_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\takeover_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\takeover_temp.png",
     "asset": "assets/cards/takeover_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\raindrops_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\raindrops_temp.png",
     "asset": "assets/cards/raindrops_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\confusion_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\confusion_temp.png",
     "asset": "assets/cards/confusion_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\barrier_crash_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\barrier_crash_temp.png",
     "asset": "assets/cards/barrier_crash_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\defensive_stance_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\defensive_stance_temp.png",
     "asset": "assets/cards/defensive_stance_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\barrier_strike_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\barrier_strike_temp.png",
     "asset": "assets/cards/barrier_strike_temp.png"
   },
   {
@@ -660,59 +476,59 @@
     "asset": "assets/cards/surge_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\fan_dance_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fan_dance_temp.png",
     "asset": "assets/cards/fan_dance_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\poise_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\poise_temp.png",
     "asset": "assets/cards/poise_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\stockpile_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stockpile_temp.png",
     "asset": "assets/cards/stockpile_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\ripen_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\ripen_temp.png",
     "asset": "assets/cards/ripen_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\appetite_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\appetite_temp.png",
     "asset": "assets/cards/appetite_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\digestion_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\digestion_temp.png",
     "asset": "assets/cards/digestion_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\scurry_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\scurry_temp.png",
     "asset": "assets/cards/scurry_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\retreat_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\retreat_temp.png",
     "asset": "assets/cards/retreat_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\teamwork_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\teamwork_temp.png",
     "asset": "assets/cards/teamwork_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\shopping_time_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\shopping_time_temp.png",
     "asset": "assets/cards/shopping_time_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\appraisal_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\appraisal_temp.png",
     "asset": "assets/cards/appraisal_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\piercing_paint_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\piercing_paint_temp.png",
     "asset": "assets/cards/piercing_paint_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\guardian_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\guardian_temp.png",
     "asset": "assets/cards/guardian_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\over_here_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\over_here_temp.png",
     "asset": "assets/cards/over_here_temp.png"
   },
   {
@@ -724,235 +540,235 @@
     "asset": "assets/cards/signal_flag.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\rigged_luck_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\rigged_luck_temp.png",
     "asset": "assets/cards/rigged_luck_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\keep_spending_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\keep_spending_temp.png",
     "asset": "assets/cards/keep_spending_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\portable_shop_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\portable_shop_temp.png",
     "asset": "assets/cards/portable_shop_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\fill_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fill_temp.png",
     "asset": "assets/cards/fill_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\rotating_square_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\rotating_square_temp.png",
     "asset": "assets/cards/rotating_square_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\fifty_gold_coin_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fifty_gold_coin_temp.png",
     "asset": "assets/cards/fifty_gold_coin_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\territory_expansion_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\territory_expansion_temp.png",
     "asset": "assets/cards/territory_expansion_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\triple_shield_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\triple_shield_temp.png",
     "asset": "assets/cards/triple_shield_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\preserve_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\preserve_temp.png",
     "asset": "assets/cards/preserve_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\solitary_gourmet_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\solitary_gourmet_temp.png",
     "asset": "assets/cards/solitary_gourmet_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\treadmill_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\treadmill_temp.png",
     "asset": "assets/cards/treadmill_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\sign_away_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\sign_away_temp.png",
     "asset": "assets/cards/sign_away_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\dispersed_paint_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\dispersed_paint_temp.png",
     "asset": "assets/cards/dispersed_paint_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\defense_transfer_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\defense_transfer_temp.png",
     "asset": "assets/cards/defense_transfer_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\combo_supply_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\combo_supply_temp.png",
     "asset": "assets/cards/combo_supply_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\strip_undercoat_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\strip_undercoat_temp.png",
     "asset": "assets/cards/strip_undercoat_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\hydration_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\hydration_temp.png",
     "asset": "assets/cards/hydration_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\perfection_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\perfection_temp.png",
     "asset": "assets/cards/perfection_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\reuse_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\reuse_temp.png",
     "asset": "assets/cards/reuse_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\vault_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\vault_temp.png",
     "asset": "assets/cards/vault_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\gold_bar_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\gold_bar_temp.png",
     "asset": "assets/cards/gold_bar_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\mud_splash_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\mud_splash_temp.png",
     "asset": "assets/cards/mud_splash_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\roar_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\roar_temp.png",
     "asset": "assets/cards/roar_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\improvisation_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\improvisation_temp.png",
     "asset": "assets/cards/improvisation_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\whim_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\whim_temp.png",
     "asset": "assets/cards/whim_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\take_wing_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\take_wing_temp.png",
     "asset": "assets/cards/take_wing_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\multiplying_spray_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\multiplying_spray_temp.png",
     "asset": "assets/cards/multiplying_spray_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\ultrasound_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\ultrasound_temp.png",
     "asset": "assets/cards/ultrasound_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\twin_strokes_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\twin_strokes_temp.png",
     "asset": "assets/cards/twin_strokes_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\new_exploration_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\new_exploration_temp.png",
     "asset": "assets/cards/new_exploration_temp.png"
   },
   {
-    "source": "Art\\Art\\Cards\\Artwork\\hachipo_smelt_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\hachipo_smelt_temp.png",
     "asset": "assets/cards/hachipo_smelt_temp.png"
   },
   {
-    "source": "Art\\Art\\Players\\Ryan\\Frames\\ryan_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Ryan\\Frames\\ryan_f1.png",
     "asset": "assets/characters/ryan-f1.png"
   },
   {
-    "source": "Art\\Art\\Players\\Colby\\Frames\\jerry_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Colby\\Frames\\jerry_f1.png",
     "asset": "assets/characters/colby-f1.png"
   },
   {
-    "source": "Art\\Art\\Players\\Potty\\Frames\\hippo_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Potty\\Frames\\hippo_f1.png",
     "asset": "assets/characters/potty-f1.png"
   },
   {
-    "source": "Art\\Art\\Players\\Ivan\\Frames\\ivan_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Ivan\\Frames\\ivan_f1.png",
     "asset": "assets/characters/ivan-f1.png"
   },
   {
-    "source": "Art\\Art\\Players\\Juliana\\Frames\\kitty_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Players\\Juliana\\Frames\\kitty_f1.png",
     "asset": "assets/characters/juliana-f1.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\card_smuggler.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\card_smuggler.png",
     "asset": "assets/guests/card_smuggler.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\chain_discounter.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\chain_discounter.png",
     "asset": "assets/guests/chain_discounter.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\flaura_no_arm.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\flaura_no_arm.png",
     "asset": "assets/guests/flaura_no_arm.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\gem_trader.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\gem_trader.png",
     "asset": "assets/guests/gem_trader.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\mother_koala.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\mother_koala.png",
     "asset": "assets/guests/mother_koala.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\pickpocket.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\pickpocket.png",
     "asset": "assets/guests/pickpocket.png"
   },
   {
-    "source": "Art\\Art\\UI\\CodexGuests\\ted.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\ted.png",
     "asset": "assets/guests/ted.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\armor.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\armor.png",
     "asset": "assets/card-icons/armor.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\cross.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\cross.png",
     "asset": "assets/card-icons/cross.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\diamond.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\diamond.png",
     "asset": "assets/card-icons/diamond.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\exhaust.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\exhaust.png",
     "asset": "assets/card-icons/exhaust.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\gold.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\gold.png",
     "asset": "assets/card-icons/gold.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\random.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\random.png",
     "asset": "assets/card-icons/random.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\square.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\square.png",
     "asset": "assets/card-icons/square.png"
   },
   {
-    "source": "Art\\Art\\Cards\\EffectIcons\\x.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\EffectIcons\\x.png",
     "asset": "assets/card-icons/x.png"
   },
   {
-    "source": "Art\\Art\\Enemies\\Ted\\Frames\\squirrel_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Ted\\Frames\\squirrel_f1.png",
     "asset": "assets/guests/full-body/ted.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\ArmlessFlaura\\Frames\\armlessflaura_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\ArmlessFlaura\\Frames\\armlessflaura_f1.png",
     "asset": "assets/guests/full-body/flaura_no_arm.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\CardSmuggler\\Frames\\cardseller_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\CardSmuggler\\Frames\\cardseller_f1.png",
     "asset": "assets/guests/full-body/card_smuggler.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\Pickpocket\\Frames\\pickpocket_f1.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\Pickpocket\\Frames\\pickpocket_f1.png",
     "asset": "assets/guests/full-body/pickpocket.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\chain_discounter.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\ChainDiscounter\\Frames\\chain_discounter_f1.png",
     "asset": "assets/guests/full-body/chain_discounter.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\GemTrader\\gemtrader_idle.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\GemTrader\\gemtrader_idle.png",
     "asset": "assets/guests/full-body/gem_trader.png"
   },
   {
-    "source": "Art\\Art\\UI\\Tavern\\MotherKoala\\mother_koala_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\MotherKoala\\mother_koala_temp.png",
     "asset": "assets/guests/full-body/mother_koala.png"
   },
   {
@@ -1044,96 +860,64 @@
     "source": "Art\\Art\\UI\\Icons\\paintcursor.png"
   },
   {
-    "asset": "assets/cards/personal_training.png",
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\personal_training.png"
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\personal_training.png",
+    "asset": "assets/cards/personal_training.png"
   },
   {
-    "asset": "assets/cards/surge.png",
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\surge.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\bean_soup.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\bean_soup_v2.png",
     "asset": "assets/consumables/bean_soup.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\pasta.png",
-    "asset": "assets/consumables/pasta.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\pizza.png",
-    "asset": "assets/consumables/pizza.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\salad.png",
     "asset": "assets/consumables/salad.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\seaweed_tea.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\seaweed_tea_v2.png",
     "asset": "assets/consumables/seaweed_tea.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\meatball.png",
-    "asset": "assets/consumables/meatball.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\melon_soda.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\melon_soda_v2.png",
     "asset": "assets/consumables/melon_soda.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\grilled_mushroom.png",
-    "asset": "assets/consumables/grilled_mushroom.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\metal_briefcase.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\metal_briefcase_v2.png",
     "asset": "assets/consumables/metal_briefcase.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\lemon_pie_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\lemon_pie_v2.png",
     "asset": "assets/consumables/lemon_pie_temp.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\sweet_potato_soup_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\sweet_potato_soup_v2.png",
     "asset": "assets/consumables/sweet_potato_soup_temp.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\chocolate_bread_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\chocolate_bread_v2.png",
     "asset": "assets/consumables/chocolate_bread_temp.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\golden_egg_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\golden_egg_v2.png",
     "asset": "assets/consumables/golden_egg_temp.png"
   },
   {
-    "source": "assets/relics/changing_cells_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\changing_cells_temp.png",
     "asset": "assets/relics/changing_cells_temp.png"
   },
   {
-    "source": "assets/relics/neat_brush_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\neat_brush_temp.png",
     "asset": "assets/relics/neat_brush_temp.png"
   },
   {
-    "source": "assets/relics/shield_pile_temp.png",
-    "asset": "assets/relics/shield_pile_temp.png"
-  },
-  {
-    "source": "assets/relics/veteran_armor_temp.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\veteran_armor_temp.png",
     "asset": "assets/relics/veteran_armor_temp.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Icons\\blue_coin.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\blue_key_temp.png",
     "asset": "assets/relics/blue_key.png"
   },
   {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\piggy_bank.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\savings_account_temp.png",
     "asset": "assets/relics/savings_account.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Chester\\chester_portrait.png",
-    "asset": "assets/enemies/chester.png"
-  },
-  {
-    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\FlauraChester\\flaura_chester_portrait.png",
-    "asset": "assets/enemies/flaurachester.png"
   },
   {
     "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Chester\\Frames",
@@ -1170,5 +954,1260 @@
       12
     ],
     "fps": 11
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\exclusive_card_pack_booster_temp.png",
+    "asset": "assets/relics/exclusive_card_pack_booster_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\upgrade_shop_temp.png",
+    "asset": "assets/relics/upgrade_shop_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\elephant_trunk_temp.png",
+    "asset": "assets/relics/elephant_trunk_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\card_pack_booster_temp.png",
+    "asset": "assets/relics/card_pack_booster_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\bite.png",
+    "asset": "assets/cards/bite.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\surge.png",
+    "asset": "assets/cards/surge.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\ryan_shield.png",
+    "asset": "assets/relics/ryan_shield.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\bell_collar.png",
+    "asset": "assets/relics/bell_collar.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\transmutation_temp.png",
+    "asset": "assets/cards/transmutation_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\loose_change_temp.png",
+    "asset": "assets/cards/loose_change_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\consume_temp.png",
+    "asset": "assets/cards/consume_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\let_me_cook_temp.png",
+    "asset": "assets/cards/let_me_cook_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\trash_can.png",
+    "asset": "assets/relics/trash_can.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\empty_can_temp.png",
+    "asset": "assets/cards/empty_can_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\crumpled_paper_temp.png",
+    "asset": "assets/cards/crumpled_paper_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\plastic_bag_temp.png",
+    "asset": "assets/cards/plastic_bag_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\scrap_metal_temp.png",
+    "asset": "assets/cards/scrap_metal_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\turn_the_tables_temp.png",
+    "asset": "assets/cards/turn_the_tables_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/megaflaura.png",
+    "resourcePrefix": "Art/Enemies/MegaFlaura/Frames/mega_flaura_f",
+    "sequence": [
+      0,
+      1,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      2,
+      3,
+      4,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      4,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      4,
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      7,
+      8,
+      6,
+      5,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "fps": 11
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/papastar.png",
+    "resourcePrefix": "Art/Enemies/PapaStar/Frames/papa_star_f",
+    "sequence": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      4,
+      5,
+      5,
+      5,
+      5,
+      6,
+      7,
+      7,
+      7,
+      7,
+      8,
+      0,
+      0,
+      0,
+      0,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      15,
+      15,
+      15,
+      15,
+      15,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      15
+    ],
+    "fps": 11
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/stoner.png",
+    "resourcePrefix": "Art/Enemies/Stoner/Frames/stoner_f",
+    "sequence": [
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      2,
+      3,
+      0,
+      0,
+      0,
+      0,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      6,
+      6,
+      6,
+      6,
+      6,
+      7,
+      8,
+      9,
+      6,
+      6,
+      6,
+      6,
+      7,
+      8,
+      9,
+      6
+    ],
+    "fps": 11
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\axis_shift.png",
+    "asset": "assets/cards/axis_shift.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\cats_eye.png",
+    "asset": "assets/cards/cats_eye.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\coffee.png",
+    "asset": "assets/cards/coffee.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\dot.png",
+    "asset": "assets/cards/dot.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\deep_draw.png",
+    "asset": "assets/cards/deep_draw.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\double_cross.png",
+    "asset": "assets/cards/double_cross.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\grand_splash.png",
+    "asset": "assets/cards/grand_splash.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\lilac_crossfire.png",
+    "asset": "assets/cards/lilac_crossfire.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\lucky_splash.png",
+    "asset": "assets/cards/lucky_splash.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\mirror.png",
+    "asset": "assets/cards/mirror.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\quick_refill.png",
+    "asset": "assets/cards/quick_refill.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\baby_koala_temp.png",
+    "asset": "assets/relics/baby_koala_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\dim.png",
+    "asset": "assets/relics/dim.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\chester_chestnut.png",
+    "asset": "assets/relics/chester_chestnut.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\cleaning_mop_temp.png",
+    "asset": "assets/relics/cleaning_mop_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\coffee_machine_temp.png",
+    "asset": "assets/relics/coffee_machine_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\shield_pile_temp.png",
+    "asset": "assets/relics/shield_pile_temp.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\star_weird.png",
+    "asset": "assets/relics/star_weird.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\wooden_shield.png",
+    "asset": "assets/relics/wooden_shield.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\zero_dividend.png",
+    "asset": "assets/relics/zero_dividend.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\pasta.png",
+    "asset": "assets/consumables/pasta.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\pizza.png",
+    "asset": "assets/consumables/pizza.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\meatball.png",
+    "asset": "assets/consumables/meatball.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Consumables\\grilled_mushroom.png",
+    "asset": "assets/consumables/grilled_mushroom.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Crystals\\gemred.png",
+    "asset": "assets/relics/gemred.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Crystals\\gemblue.png",
+    "asset": "assets/relics/gemblue.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Crystals\\gemgreen.png",
+    "asset": "assets/relics/gemgreen.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Crystals\\gemyellow.png",
+    "asset": "assets/relics/gemyellow.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Crystals\\gempurple.png",
+    "asset": "assets/relics/gempurple.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Ted\\ted_portrait.png",
+    "asset": "assets/enemies/ted.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Flaura\\flaura.png",
+    "asset": "assets/enemies/flaura.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Mayple\\mayple_portrait.png",
+    "asset": "assets/enemies/mayple.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Snek\\snek_portrait.png",
+    "asset": "assets/enemies/snek.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Gemi\\gemi.png",
+    "asset": "assets/enemies/gemi.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Blobber\\blobber_portrait.png",
+    "asset": "assets/enemies/blobber.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Chester\\chester_portrait.png",
+    "asset": "assets/enemies/chester.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\FlauraChester\\flaura_chester_portrait.png",
+    "asset": "assets/enemies/flaurachester.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Mossy\\mossy.png",
+    "asset": "assets/enemies/mossy.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Wendy\\wendy.png",
+    "asset": "assets/enemies/wendy.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\MegaFlaura\\mega_flaura_portrait.png",
+    "asset": "assets/enemies/megaflaura.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\PapaStar\\papa_star_portrait.png",
+    "asset": "assets/enemies/papastar.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\HyperFlaura\\hyper_flaura.png",
+    "asset": "assets/enemies/hyperflaura.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\MegaChester\\mega_chester.png",
+    "asset": "assets/enemies/megachester.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\MegaWendy\\mega_wendy.png",
+    "asset": "assets/enemies/megawendy.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Trashmania\\trashmania.png",
+    "asset": "assets/enemies/trashmania.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Stoner\\stoner_portrait.png",
+    "asset": "assets/enemies/stoner.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Ruby\\ruby.png",
+    "asset": "assets/enemies/ruby.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Mushy\\mushy.png",
+    "asset": "assets/enemies/mushy.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Citrina\\citrina.png",
+    "asset": "assets/enemies/citrina.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Gemi\\gemi.png",
+    "asset": "assets/enemies/gemquartet.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Jemerald\\jemerald.png",
+    "asset": "assets/enemies/jemerald.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Amethy\\amethy.png",
+    "asset": "assets/enemies/amethy.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Shapira\\shapira.png",
+    "asset": "assets/enemies/shapira.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Grandmastar\\grandmastar.png",
+    "asset": "assets/enemies/grandmastar.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Stoner\\stoner_portrait.png",
+    "asset": "assets/enemies/stonertrio.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Bilby\\bilby_temp.png",
+    "asset": "assets/enemies/bilby.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Sepirot\\sepirot_portrait.png",
+    "asset": "assets/enemies/sepirot.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Vanditfly\\vanditfly_portrait.png",
+    "asset": "assets/enemies/vanditfly.png"
+  },
+  {
+    "asset": "assets/enemies/hopper.png",
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Hopper\\hopper_portrait.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Spidey\\spidey_temp.png",
+    "asset": "assets/enemies/spidey.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Hallucyshroom\\hallucyshroom_temp.png",
+    "asset": "assets/enemies/hallucyshroom.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Glider\\glider_temp.png",
+    "asset": "assets/enemies/glider.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Ribbit\\ribbit_temp.png",
+    "asset": "assets/enemies/ribbit.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Shapira\\shapira.png",
+    "asset": "assets/enemies/shapiracitrinaquartet.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Enemies\\Moley\\moley_portrait.png",
+    "asset": "assets/enemies/moley.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\WorldIntro\\Miriam\\miriam.png",
+    "asset": "assets/guides/miriam.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\WorldIntro\\Hachipo\\hachipo.png",
+    "asset": "assets/guides/hachipo.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\WorldIntro\\Amina\\amina.png",
+    "asset": "assets/guides/amina.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\pebble.png",
+    "asset": "assets/relics/celia_pebble.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\sandbag.png",
+    "asset": "assets/relics/celia_sandbag.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\lucky_pouch.png",
+    "asset": "assets/relics/celia_lucky_pouch.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\small_gem.png",
+    "asset": "assets/relics/celia_small_gem.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\trumpet.png",
+    "asset": "assets/relics/celia_trumpet.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\mud_orb.png",
+    "asset": "assets/relics/celia_mud_orb.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\headband.png",
+    "asset": "assets/relics/celia_headband.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\shard.png",
+    "asset": "assets/relics/celia_shard.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\WorldIntro\\Celia\\celia.png",
+    "asset": "assets/guides/celia.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/moley.png",
+    "resourcePrefix": "Art/Enemies/Moley/Frames/moley_f",
+    "sequence": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      0,
+      0,
+      5,
+      5,
+      6,
+      7,
+      7,
+      8,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      16,
+      17,
+      18,
+      19,
+      19,
+      19,
+      19,
+      18,
+      20,
+      21,
+      21,
+      22,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      23,
+      24,
+      25,
+      26,
+      27,
+      23,
+      24,
+      25,
+      26,
+      27,
+      23,
+      24,
+      25,
+      26,
+      27,
+      23,
+      28,
+      29,
+      30,
+      30,
+      30,
+      30,
+      31,
+      32,
+      33,
+      0,
+      34,
+      0
+    ],
+    "fps": 11
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/vanditfly.png",
+    "resourcePrefix": "Art/Enemies/Vanditfly/Frames/vanditfly_f",
+    "sequence": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      11,
+      10,
+      9,
+      10,
+      11,
+      12,
+      11,
+      10,
+      9,
+      10,
+      11,
+      12,
+      11,
+      10,
+      9,
+      13,
+      14,
+      15,
+      16
+    ],
+    "fps": 11.11111111111111
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/sepirot.png",
+    "resourcePrefix": "Art/Enemies/Sepirot/Frames/sepirot_f",
+    "sequence": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      9,
+      10,
+      11,
+      12,
+      13,
+      9,
+      10,
+      11,
+      12,
+      13,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18
+    ],
+    "fps": 11.11111111111111
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Scripts\\Combat\\PortraitAnimationCatalog.cs",
+    "asset": "assets/enemies/animated/hopper.png",
+    "resourcePrefix": "Art/Enemies/Hopper/Frames/hopper_f",
+    "sequence": [
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      0,
+      0,
+      1,
+      2,
+      2,
+      3,
+      4,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      13,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "fps": 11,
+    "verticalFrameOffsets": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      -0.02,
+      -0.25,
+      -0.24,
+      -0.12
+    ]
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\appetite.png",
+    "asset": "assets/cards/appetite.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\appraisal.png",
+    "asset": "assets/cards/appraisal.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\barrier_crash.png",
+    "asset": "assets/cards/barrier_crash.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\barrier_strike.png",
+    "asset": "assets/cards/barrier_strike.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\combo_supply.png",
+    "asset": "assets/cards/combo_supply.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\confusion.png",
+    "asset": "assets/cards/confusion.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\crumpled_paper.png",
+    "asset": "assets/cards/crumpled_paper.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\dead_flaura_v2.png",
+    "asset": "assets/cards/dead_flaura_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\defense_transfer.png",
+    "asset": "assets/cards/defense_transfer.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\defensive_stance.png",
+    "asset": "assets/cards/defensive_stance.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\digestion.png",
+    "asset": "assets/cards/digestion.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\dispersed_paint.png",
+    "asset": "assets/cards/dispersed_paint.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\empty_can.png",
+    "asset": "assets/cards/empty_can.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fan_dance.png",
+    "asset": "assets/cards/fan_dance.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\gold_bar.png",
+    "asset": "assets/cards/gold_bar.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\guardian.png",
+    "asset": "assets/cards/guardian.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\guilt_v2.png",
+    "asset": "assets/cards/guilt_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\hydration.png",
+    "asset": "assets/cards/hydration.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\improvisation.png",
+    "asset": "assets/cards/improvisation.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\let_me_cook.png",
+    "asset": "assets/cards/let_me_cook.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\mud_splash.png",
+    "asset": "assets/cards/mud_splash.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\over_here.png",
+    "asset": "assets/cards/over_here.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\perfection.png",
+    "asset": "assets/cards/perfection.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\piercing_paint.png",
+    "asset": "assets/cards/piercing_paint.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\plastic_bag.png",
+    "asset": "assets/cards/plastic_bag.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\poise.png",
+    "asset": "assets/cards/poise.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\portable_shop.png",
+    "asset": "assets/cards/portable_shop.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\preserve.png",
+    "asset": "assets/cards/preserve.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\raindrops.png",
+    "asset": "assets/cards/raindrops.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\reuse.png",
+    "asset": "assets/cards/reuse.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\retreat.png",
+    "asset": "assets/cards/retreat.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\rigged_luck.png",
+    "asset": "assets/cards/rigged_luck.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\ripen.png",
+    "asset": "assets/cards/ripen.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\roar.png",
+    "asset": "assets/cards/roar.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\savor.png",
+    "asset": "assets/cards/savor.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\scrap_metal.png",
+    "asset": "assets/cards/scrap_metal.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\scurry.png",
+    "asset": "assets/cards/scurry.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\shopping_time.png",
+    "asset": "assets/cards/shopping_time.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\hachipo_smelt.png",
+    "asset": "assets/cards/hachipo_smelt.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\solitary_gourmet.png",
+    "asset": "assets/cards/solitary_gourmet.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\keep_spending.png",
+    "asset": "assets/cards/keep_spending.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\territory_expansion.png",
+    "asset": "assets/cards/territory_expansion.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stockpile.png",
+    "asset": "assets/cards/stockpile.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stone_fragment_v2.png",
+    "asset": "assets/cards/stone_fragment_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\stoner_soul_v2.png",
+    "asset": "assets/cards/stoner_soul_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\strip_undercoat.png",
+    "asset": "assets/cards/strip_undercoat.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\takeover.png",
+    "asset": "assets/cards/takeover.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\teamwork.png",
+    "asset": "assets/cards/teamwork.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\treadmill.png",
+    "asset": "assets/cards/treadmill.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\triple_shield.png",
+    "asset": "assets/cards/triple_shield.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\trust_me.png",
+    "asset": "assets/cards/trust_me.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\vault.png",
+    "asset": "assets/cards/vault.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\whim.png",
+    "asset": "assets/cards/whim.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fifty_gold_coin.png",
+    "asset": "assets/cards/fifty_gold_coin.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fill.png",
+    "asset": "assets/cards/fill.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\fix_it_v2.png",
+    "asset": "assets/cards/fix_it_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\multiplying_spray.png",
+    "asset": "assets/cards/multiplying_spray.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\rotating_square.png",
+    "asset": "assets/cards/rotating_square.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\take_wing.png",
+    "asset": "assets/cards/take_wing.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\twin_strokes.png",
+    "asset": "assets/cards/twin_strokes.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Cards\\Artwork\\ultrasound.png",
+    "asset": "assets/cards/ultrasound.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\card_pack_booster.png",
+    "asset": "assets/relics/card_pack_booster.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\headband_v2.png",
+    "asset": "assets/relics/celia_headband_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\lucky_pouch_v2.png",
+    "asset": "assets/relics/celia_lucky_pouch_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\mud_orb_v2.png",
+    "asset": "assets/relics/celia_mud_orb_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\pebble_v2.png",
+    "asset": "assets/relics/celia_pebble_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\sandbag_v2.png",
+    "asset": "assets/relics/celia_sandbag_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\shard_v2.png",
+    "asset": "assets/relics/celia_shard_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\small_gem_v2.png",
+    "asset": "assets/relics/celia_small_gem_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Celia\\trumpet_v2.png",
+    "asset": "assets/relics/celia_trumpet_v2.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\changing_cells.png",
+    "asset": "assets/relics/changing_cells.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\elegant_fork.png",
+    "asset": "assets/relics/elegant_fork.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\eucalyptus.png",
+    "asset": "assets/relics/eucalyptus.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\exclusive_card_pack_booster.png",
+    "asset": "assets/relics/exclusive_card_pack_booster.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_anvil.png",
+    "asset": "assets/relics/hachipo_anvil.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_crystal.png",
+    "asset": "assets/relics/hachipo_crystal.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_furnace.png",
+    "asset": "assets/relics/hachipo_furnace.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_gathering_net.png",
+    "asset": "assets/relics/hachipo_gathering_net.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_hammer.png",
+    "asset": "assets/relics/hachipo_hammer.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_pickaxe.png",
+    "asset": "assets/relics/hachipo_pickaxe.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_rope.png",
+    "asset": "assets/relics/hachipo_rope.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_tongs.png",
+    "asset": "assets/relics/hachipo_tongs.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Hachipo\\hachipo_whetstone.png",
+    "asset": "assets/relics/hachipo_whetstone.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_bracelet.png",
+    "asset": "assets/relics/miriam_bracelet.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_handbag.png",
+    "asset": "assets/relics/miriam_handbag.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_hat.png",
+    "asset": "assets/relics/miriam_hat.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_heels.png",
+    "asset": "assets/relics/miriam_heels.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_magnifier.png",
+    "asset": "assets/relics/miriam_magnifier.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_mirror.png",
+    "asset": "assets/relics/miriam_mirror.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_prayer.png",
+    "asset": "assets/relics/miriam_prayer.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_ring.png",
+    "asset": "assets/relics/miriam_ring.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Miriam\\miriam_silence.png",
+    "asset": "assets/relics/miriam_silence.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_beret.png",
+    "asset": "assets/relics/ted_beret.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_brush.png",
+    "asset": "assets/relics/ted_brush.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_gloves.png",
+    "asset": "assets/relics/ted_gloves.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_headband.png",
+    "asset": "assets/relics/ted_headband.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_iron.png",
+    "asset": "assets/relics/ted_iron.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_leaf.png",
+    "asset": "assets/relics/ted_leaf.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_milk.png",
+    "asset": "assets/relics/ted_milk.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_red_chestnut.png",
+    "asset": "assets/relics/ted_red_chestnut.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_suitcase.png",
+    "asset": "assets/relics/ted_suitcase.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\Ted\\ted_writing_pen.png",
+    "asset": "assets/relics/ted_writing_pen.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\upgrade_shop.png",
+    "asset": "assets/relics/upgrade_shop.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\veteran_armor.png",
+    "asset": "assets/relics/veteran_armor.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\Relics\\wristband.png",
+    "asset": "assets/relics/wristband.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\CodexGuests\\miriam.png",
+    "asset": "assets/guests/miriam.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\WorldIntro\\Miriam\\miriam.png",
+    "asset": "assets/guests/full-body/miriam.png"
+  },
+  {
+    "source": "C:\\UnityProject\\ChromaBlitz\\Assets\\Resources\\Art\\UI\\Tavern\\miriam_game_board.png",
+    "asset": "assets/guests/miriam-board.png"
   }
 ]
